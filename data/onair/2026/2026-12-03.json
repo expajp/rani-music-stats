@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-03",
+  "fetchedAt": "2026-12-03T13:01:40.471Z",
+  "plays": [
+    {
+      "time": "08:30:14",
+      "title": "JEWEL SONG",
+      "artist": "BoA"
+    },
+    {
+      "time": "08:35:29",
+      "title": "Don't You Want Me",
+      "artist": "The Human League"
+    },
+    {
+      "time": "08:39:14",
+      "title": "灰色",
+      "artist": "大森元貴"
+    },
+    {
+      "time": "08:43:14",
+      "title": "expectations feat. Chappell Roan",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "08:46:53",
+      "title": "花は誰のもの？",
+      "artist": "STU48"
+    },
+    {
+      "time": "08:50:54",
+      "title": "Foolish",
+      "artist": "Ashanti"
+    },
+    {
+      "time": "08:54:34",
+      "title": "冬のうた",
+      "artist": "Kiroro"
+    },
+    {
+      "time": "09:00:13",
+      "title": "水平線",
+      "artist": "back number"
+    },
+    {
+      "time": "09:04:46",
+      "title": "Take Me Home, Country Roads",
+      "artist": "Olivia Newton-John"
+    },
+    {
+      "time": "09:09:07",
+      "title": "The Wave",
+      "artist": "Jungle"
+    },
+    {
+      "time": "09:12:22",
+      "title": "思い過ごしも恋のうち",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "09:16:41",
+      "title": "Made You Look",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "09:18:52",
+      "title": "Without You",
+      "artist": "Mariah Carey"
+    },
+    {
+      "time": "09:22:12",
+      "title": "Woven City",
+      "artist": "ナオト・インティライミ"
+    },
+    {
+      "time": "09:24:59",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Michael Buble"
+    },
+    {
+      "time": "09:29:09",
+      "title": "SNOW DOMEの約束",
+      "artist": "Kis-My-Ft2"
+    },
+    {
+      "time": "09:34:00",
+      "title": "Midnight Bottle",
+      "artist": "Colbie Caillat"
+    },
+    {
+      "time": "09:37:35",
+      "title": "グッタイム",
+      "artist": "Snow Man"
+    },
+    {
+      "time": "09:40:51",
+      "title": "Be My Baby",
+      "artist": "Vanessa Paradis"
+    },
+    {
+      "time": "09:44:17",
+      "title": "またね",
+      "artist": "SHISHAMO"
+    },
+    {
+      "time": "09:49:11",
+      "title": "Chandelier",
+      "artist": "Sia"
+    },
+    {
+      "time": "09:52:40",
+      "title": "TABOO",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "09:56:08",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber"
+    },
+    {
+      "time": "09:59:06",
+      "title": "Every Little Step",
+      "artist": "Bobby Brown"
+    },
+    {
+      "time": "10:02:49",
+      "title": "SUNRISE",
+      "artist": "YONA YONA WEEKENDERS"
+    },
+    {
+      "time": "10:09:19",
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy"
+    },
+    {
+      "time": "10:12:56",
+      "title": "北風と太陽",
+      "artist": "E-girls"
+    },
+    {
+      "time": "10:17:12",
+      "title": "Born to Run",
+      "artist": "Bruce Springsteen"
+    },
+    {
+      "time": "10:21:33",
+      "title": "Daydream",
+      "artist": "The Aces"
+    },
+    {
+      "time": "10:23:58",
+      "title": "ハピネス",
+      "artist": "AI"
+    },
+    {
+      "time": "10:29:18",
+      "title": "悲しみは雪のように",
+      "artist": "浜田省吾"
+    },
+    {
+      "time": "10:33:25",
+      "title": "Cake By the Ocean",
+      "artist": "DNCE"
+    },
+    {
+      "time": "10:36:58",
+      "title": "10時の方角",
+      "artist": "sumika"
+    },
+    {
+      "time": "10:40:33",
+      "title": "Dancing On The Wall",
+      "artist": "MUNA"
+    },
+    {
+      "time": "10:44:17",
+      "title": "TOMORROW〜しあわせの法則〜",
+      "artist": "Flower"
+    },
+    {
+      "time": "10:49:22",
+      "title": "幸せについて、僕が考えたこと",
+      "artist": "優里"
+    },
+    {
+      "time": "10:53:00",
+      "title": "Cartoon Heroes",
+      "artist": "Aqua"
+    },
+    {
+      "time": "10:56:31",
+      "title": "恋とマシンガン",
+      "artist": "フリッパーズ・ギター"
+    },
+    {
+      "time": "11:00:18",
+      "title": "Love Me Like You Do",
+      "artist": "Ellie Goulding"
+    },
+    {
+      "time": "11:04:22",
+      "title": "イルミネーション",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "11:09:50",
+      "title": "You'll Be In My Heart",
+      "artist": "Phil Collins"
+    },
+    {
+      "time": "11:14:01",
+      "title": "さながらロンリー",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "11:16:58",
+      "title": "Coke and Mentos",
+      "artist": "salem ilese"
+    },
+    {
+      "time": "11:19:03",
+      "title": "Snow Dance",
+      "artist": "Dreams Come True"
+    },
+    {
+      "time": "11:23:22",
+      "title": "China Girl",
+      "artist": "David Bowie"
+    },
+    {
+      "time": "11:29:49",
+      "title": "さよならは言わない",
+      "artist": "yama"
+    },
+    {
+      "time": "11:33:42",
+      "title": "Nothing's Impossible feat. Rachel Platten",
+      "artist": "A Great Big World"
+    },
+    {
+      "time": "11:37:55",
+      "title": "Motivation",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "11:41:43",
+      "title": "アン／ペア",
+      "artist": "KinKi Kids"
+    },
+    {
+      "time": "11:45:16",
+      "title": "Perfect To Me",
+      "artist": "Anne-Marie"
+    },
+    {
+      "time": "11:49:38",
+      "title": "アイノカタチ feat. HIDE (GReeeeN) ",
+      "artist": "MISIA"
+    },
+    {
+      "time": "11:53:52",
+      "title": "Perfect Strangers feat. JP Cooper",
+      "artist": "Jonas Blue"
+    },
+    {
+      "time": "11:56:59",
+      "title": "Your Song",
+      "artist": "LOVE PSYCHEDELICO"
+    },
+    {
+      "time": "12:00:14",
+      "title": "夜鷹 - Yodaka",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "12:03:28",
+      "title": "Through the Fire ",
+      "artist": "Chaka Khan"
+    },
+    {
+      "time": "12:09:17",
+      "title": "BLIZZARD",
+      "artist": "松任谷由実"
+    },
+    {
+      "time": "12:13:36",
+      "title": "Too Much To Ask",
+      "artist": "Niall Horan"
+    },
+    {
+      "time": "12:17:13",
+      "title": "DESIRE -情熱-",
+      "artist": "中森明菜"
+    },
+    {
+      "time": "12:21:30",
+      "title": "It Was A... (Masked Christmas) feat. Ariana Grande & Megan Thee Stallion",
+      "artist": "Jimmy Fallon"
+    },
+    {
+      "time": "12:24:23",
+      "title": "アイカタ",
+      "artist": "ベリーグッドマン"
+    },
+    {
+      "time": "12:29:20",
+      "title": "雪風",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "12:32:16",
+      "title": "Bridge Over Troubled Water",
+      "artist": "Simon & Garfunkel"
+    },
+    {
+      "time": "12:37:01",
+      "title": "東京VICTORY",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "12:41:58",
+      "title": "Stay With Me",
+      "artist": "Sam Smith"
+    },
+    {
+      "time": "12:44:45",
+      "title": "エンバートーチ",
+      "artist": "sumika"
+    },
+    {
+      "time": "12:49:21",
+      "title": "冬のプレゼント",
+      "artist": "もさを。"
+    },
+    {
+      "time": "12:54:13",
+      "title": "Drive Safe. ",
+      "artist": "Myles Smith & Niall Horan"
+    },
+    {
+      "time": "12:57:27",
+      "title": "Period",
+      "artist": "iri"
+    },
+    {
+      "time": "13:00:49",
+      "title": "あの日にかえりたい",
+      "artist": "今井美樹"
+    },
+    {
+      "time": "13:04:46",
+      "title": "I Can't Stop Thinking About You",
+      "artist": "Sting"
+    },
+    {
+      "time": "13:09:28",
+      "title": "結び",
+      "artist": "Ayumu Imazu"
+    },
+    {
+      "time": "13:12:50",
+      "title": "Don't Wanna Know feat. Kendrick Lamar",
+      "artist": "Maroon 5"
+    },
+    {
+      "time": "13:16:19",
+      "title": "もっと",
+      "artist": "aiko"
+    },
+    {
+      "time": "13:20:54",
+      "title": "Love In Exile feat. Michael McDonald & Kenny Loggins",
+      "artist": "Charlie Puth"
+    },
+    {
+      "time": "13:24:07",
+      "title": "Beautiful Journey ",
+      "artist": "平井大"
+    },
+    {
+      "time": "13:29:31",
+      "title": "それなのに",
+      "artist": "Uru"
+    },
+    {
+      "time": "13:33:22",
+      "title": "I Should Be So Lucky",
+      "artist": "Kylie Minogue"
+    },
+    {
+      "time": "13:36:35",
+      "title": "雪の音",
+      "artist": "Novelbright"
+    },
+    {
+      "time": "13:40:18",
+      "title": "WINTER SONG",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "13:44:52",
+      "title": "You Might Like It",
+      "artist": "Jason Mraz"
+    },
+    {
+      "time": "13:49:35",
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "13:52:35",
+      "title": "CHEERS",
+      "artist": "Mrs. GREEN APPLE"
+    },
+    {
+      "time": "13:55:49",
+      "title": "Girlfriend",
+      "artist": "Pebbles"
+    },
+    {
+      "time": "13:59:52",
+      "title": "snow jam",
+      "artist": "Rin音"
+    },
+    {
+      "time": "14:02:49",
+      "title": "Mother",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "14:05:13",
+      "title": "Video Killed The Radio Star",
+      "artist": "The Buggles"
+    },
+    {
+      "time": "14:09:45",
+      "title": "A Good Day",
+      "artist": "Anderson .Paak & Cordae"
+    },
+    {
+      "time": "14:12:08",
+      "title": "Let it snow!",
+      "artist": "DEAN FUJIOKA"
+    },
+    {
+      "time": "14:16:27",
+      "title": "Tonight's the Night (Gonna Be Alright)",
+      "artist": "Rod Stewart"
+    },
+    {
+      "time": "14:20:13",
+      "title": "You feat. UMI",
+      "artist": "藤井風"
+    },
+    {
+      "time": "14:24:46",
+      "title": "I Need to be in Love",
+      "artist": "Carpenters"
+    },
+    {
+      "time": "14:29:41",
+      "title": "好きでいて",
+      "artist": "Ado"
+    },
+    {
+      "time": "14:33:40",
+      "title": "Your Blood",
+      "artist": "AURORA"
+    },
+    {
+      "time": "14:37:40",
+      "title": "君は天然色",
+      "artist": "大滝詠一"
+    },
+    {
+      "time": "14:42:35",
+      "title": "Dance Dance Dance!",
+      "artist": "Barry Can't Swim"
+    },
+    {
+      "time": "14:46:07",
+      "title": "Sweetie",
+      "artist": "ME:I"
+    },
+    {
+      "time": "14:49:47",
+      "title": "Lonely Dancers",
+      "artist": "Conan Gray"
+    },
+    {
+      "time": "14:52:12",
+      "title": "声",
+      "artist": "羊文学"
+    },
+    {
+      "time": "14:56:29",
+      "title": "Any Other Fool",
+      "artist": "Patti Austin with Sadao Watanabe"
+    },
+    {
+      "time": "15:03:12",
+      "title": "冬のファンタジー",
+      "artist": "カズン"
+    },
+    {
+      "time": "15:07:58",
+      "title": "Angel",
+      "artist": "PinkPantheress"
+    },
+    {
+      "time": "15:11:10",
+      "title": "心をとめないで",
+      "artist": "ゆず "
+    },
+    {
+      "time": "15:13:57",
+      "title": "Will You Still Love Me?",
+      "artist": "Chicago"
+    },
+    {
+      "time": "15:17:55",
+      "title": "カゲボウシ",
+      "artist": "スガシカオ"
+    },
+    {
+      "time": "15:22:10",
+      "title": "硝子窓",
+      "artist": "King Gnu"
+    },
+    {
+      "time": "15:25:40",
+      "title": "El Condor Pasa",
+      "artist": "Simon & Garfunkel"
+    },
+    {
+      "time": "15:29:14",
+      "title": "又三郎",
+      "artist": "ヨルシカ"
+    },
+    {
+      "time": "15:32:57",
+      "title": "NO TEARS FOR NEW YEAR'S",
+      "artist": "Katy Perry"
+    },
+    {
+      "time": "15:36:12",
+      "title": "Umm",
+      "artist": "sumika"
+    },
+    {
+      "time": "15:40:00",
+      "title": "Together Again",
+      "artist": "Janet Jackson"
+    },
+    {
+      "time": "15:43:58",
+      "title": "希望の轍",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "15:49:17",
+      "title": "冬はこれからだ！",
+      "artist": "秦基博 & スキマスイッチ"
+    },
+    {
+      "time": "15:54:34",
+      "title": "Two Hearts",
+      "artist": "Danny L Harle & Dua Lipa"
+    },
+    {
+      "time": "15:58:24",
+      "title": "ハミング",
+      "artist": "幾田りら"
+    },
+    {
+      "time": "16:01:56",
+      "title": "不思議なピーチパイ",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "16:05:53",
+      "title": "Christmas Tree ",
+      "artist": "Lady Gaga"
+    },
+    {
+      "time": "16:09:26",
+      "title": "Boogie's in My Soul",
+      "artist": "Chaka Khan & Snoop Dogg"
+    },
+    {
+      "time": "16:13:01",
+      "title": "LAT.43°N 〜forty-three degrees north latitude〜",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "16:18:54",
+      "title": "Echoes In Rain",
+      "artist": "Enya"
+    },
+    {
+      "time": "16:21:46",
+      "title": "Missing",
+      "artist": "BE:FIRST"
+    },
+    {
+      "time": "16:24:31",
+      "title": "Eye in the Sky",
+      "artist": "The Alan Parsons Project"
+    },
+    {
+      "time": "16:29:31",
+      "title": "Brand New",
+      "artist": "Mrs. GREEN APPLE"
+    },
+    {
+      "time": "16:32:56",
+      "title": "Shout Out to My Ex",
+      "artist": "Little Mix"
+    },
+    {
+      "time": "16:36:52",
+      "title": "手紙",
+      "artist": "back number"
+    },
+    {
+      "time": "16:41:12",
+      "title": "Better When I'm Dancin' ",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "16:44:03",
+      "title": "涙雪",
+      "artist": "Sonar Pocket"
+    },
+    {
+      "time": "16:49:34",
+      "title": "So Am I",
+      "artist": "Ava Max"
+    },
+    {
+      "time": "16:52:32",
+      "title": "Cosmic Treat",
+      "artist": "Perfume"
+    },
+    {
+      "time": "16:55:31",
+      "title": "Karma Chameleon ",
+      "artist": "Culture Club"
+    },
+    {
+      "time": "17:10:12",
+      "title": "見知らぬ糸",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "17:14:12",
+      "title": "This Time I Know It's For Real ",
+      "artist": "Donna Summer"
+    },
+    {
+      "time": "17:17:34",
+      "title": "幸せって。",
+      "artist": "Crystal Kay"
+    },
+    {
+      "time": "17:21:45",
+      "title": "I knew it, I knew you",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "17:24:37",
+      "title": "Lovers Again",
+      "artist": "EXILE"
+    },
+    {
+      "time": "17:29:15",
+      "title": "壊れかけのRadio",
+      "artist": "徳永英明"
+    },
+    {
+      "time": "17:34:12",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish"
+    },
+    {
+      "time": "17:37:37",
+      "title": "Smile",
+      "artist": "Suchmos"
+    },
+    {
+      "time": "17:41:35",
+      "title": "Love Theme from St. Elmo's Fire",
+      "artist": "David Foster"
+    },
+    {
+      "time": "17:44:59",
+      "title": "Blue Thermal",
+      "artist": "SHE'S"
+    },
+    {
+      "time": "17:49:01",
+      "title": "Daft Punk",
+      "artist": "Pentatonix"
+    },
+    {
+      "time": "17:53:02",
+      "title": "Ai No Corrida",
+      "artist": "Quincy Jones"
+    },
+    {
+      "time": "18:00:25",
+      "title": "フラグメンツ",
+      "artist": "秦基博"
+    },
+    {
+      "time": "18:03:53",
+      "title": "Whatever",
+      "artist": "Oasis"
+    },
+    {
+      "time": "18:08:43",
+      "title": "ロマンスの神様",
+      "artist": "広瀬香美"
+    },
+    {
+      "time": "18:13:04",
+      "title": "Perfect Duet with Beyonce",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "time": "18:17:16",
+      "title": "Crazy for You",
+      "artist": "Madonna"
+    },
+    {
+      "time": "18:21:15",
+      "title": "Snowdome",
+      "artist": "木村カエラ"
+    },
+    {
+      "time": "18:25:41",
+      "title": "My Oh My with Bebe Rexha & Tove Lo",
+      "artist": "Kylie Minogue"
+    },
+    {
+      "time": "18:28:36",
+      "title": "Story",
+      "artist": "AI"
+    },
+    {
+      "time": "18:33:22",
+      "title": "Champagne",
+      "artist": "Remi Wolf"
+    },
+    {
+      "time": "18:36:49",
+      "title": "公園通り",
+      "artist": "ゆず"
+    },
+    {
+      "time": "18:40:31",
+      "title": "Loneliest Time Of Year",
+      "artist": "Mabel"
+    },
+    {
+      "time": "18:43:47",
+      "title": "Yellow Brick Road",
+      "artist": "ONE OR EIGHT"
+    },
+    {
+      "time": "18:46:29",
+      "title": "Please Please Please",
+      "artist": "Sabrina Carpenter"
+    },
+    {
+      "time": "18:49:28",
+      "title": "みんなのうた",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "18:53:38",
+      "title": "I Gotta Feeling ",
+      "artist": "The Black Eyed Peas"
+    }
+  ]
+}

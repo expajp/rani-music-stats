@@ -1,0 +1,806 @@
+{
+  "date": "2026-12-08",
+  "fetchedAt": "2026-12-08T00:14:07.062Z",
+  "plays": [
+    {
+      "time": "08:01:14",
+      "title": "遠い街のどこかで",
+      "artist": "中山美穂"
+    },
+    {
+      "time": "08:07:03",
+      "title": "Nite And Day",
+      "artist": "Al B. Sure!"
+    },
+    {
+      "time": "08:12:03",
+      "title": "灰色",
+      "artist": "大森元貴"
+    },
+    {
+      "time": "08:16:03",
+      "title": "The Wave",
+      "artist": "Jungle"
+    },
+    {
+      "time": "08:19:18",
+      "title": "駅",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "08:23:57",
+      "title": "Clocks",
+      "artist": "Coldplay"
+    },
+    {
+      "time": "08:28:01",
+      "title": "栄光の架橋",
+      "artist": "ゆず"
+    },
+    {
+      "time": "08:32:51",
+      "title": "Lucid Dream",
+      "artist": "Owl City"
+    },
+    {
+      "time": "08:37:03",
+      "title": "別の人の彼女になったよ",
+      "artist": "wacci"
+    },
+    {
+      "time": "08:42:09",
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John"
+    },
+    {
+      "time": "08:45:30",
+      "title": "I Don't Want To Miss A Thing (Rock Mix)",
+      "artist": "Aerosmith"
+    },
+    {
+      "time": "08:49:38",
+      "title": "君にじゃなくて、君と",
+      "artist": "REIKO"
+    },
+    {
+      "time": "08:52:50",
+      "title": "Shout To The Top!",
+      "artist": "The Style Council"
+    },
+    {
+      "time": "08:56:00",
+      "title": "クリスマス",
+      "artist": "JUDY AND MARY"
+    },
+    {
+      "time": "09:00:12",
+      "title": "コイワズライ",
+      "artist": "Aimer"
+    },
+    {
+      "time": "09:04:00",
+      "title": "(Everything I Do) I Do It For You",
+      "artist": "Bryan Adams"
+    },
+    {
+      "time": "09:09:13",
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone"
+    },
+    {
+      "time": "09:13:04",
+      "title": "全力少年",
+      "artist": "スキマスイッチ"
+    },
+    {
+      "time": "09:17:23",
+      "title": "Dreaming, backwards",
+      "artist": "Ella Vos"
+    },
+    {
+      "time": "09:20:49",
+      "title": "I Want It That Way",
+      "artist": "Backstreet Boys"
+    },
+    {
+      "time": "09:24:16",
+      "title": "My Voice, My Life",
+      "artist": "milet"
+    },
+    {
+      "time": "09:29:17",
+      "title": "LAST CHRISTMAS",
+      "artist": "EXILE"
+    },
+    {
+      "time": "09:34:10",
+      "title": "Shameless",
+      "artist": "Camila Cabello"
+    },
+    {
+      "time": "09:37:42",
+      "title": "Day of the green",
+      "artist": "大橋トリオ"
+    },
+    {
+      "time": "09:40:58",
+      "title": "How Crazy Are You?",
+      "artist": "Meja"
+    },
+    {
+      "time": "09:44:38",
+      "title": "MASCARA",
+      "artist": "King Gnu"
+    },
+    {
+      "time": "09:49:17",
+      "title": "Wonderful Christmastime",
+      "artist": "Paul McCartney"
+    },
+    {
+      "time": "09:52:58",
+      "title": "好きでいて",
+      "artist": "Ado"
+    },
+    {
+      "time": "09:56:57",
+      "title": "Hurt Me",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "10:00:09",
+      "title": "Do You Remember ",
+      "artist": "Phil Collins"
+    },
+    {
+      "time": "10:04:26",
+      "title": "Answer",
+      "artist": "家入レオ"
+    },
+    {
+      "time": "10:09:24",
+      "title": "expectations feat. Chappell Roan",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "10:13:04",
+      "title": "うららか",
+      "artist": "Da-iCE"
+    },
+    {
+      "time": "10:17:20",
+      "title": "Gloria",
+      "artist": "Laura Branigan"
+    },
+    {
+      "time": "10:21:02",
+      "title": "Hidden Agenda",
+      "artist": "Craig David"
+    },
+    {
+      "time": "10:24:28",
+      "title": "feel my soul",
+      "artist": "YUI"
+    },
+    {
+      "time": "10:29:23",
+      "title": "涙のキッス",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "10:33:57",
+      "title": "Little Things",
+      "artist": "ABBA"
+    },
+    {
+      "time": "10:37:00",
+      "title": "ブラウニー",
+      "artist": "もさを。"
+    },
+    {
+      "time": "10:40:42",
+      "title": "Dance Dance Dance!",
+      "artist": "Barry Can't Swim"
+    },
+    {
+      "time": "10:44:14",
+      "title": "恋",
+      "artist": "星野源"
+    },
+    {
+      "time": "10:49:28",
+      "title": "大空港",
+      "artist": "離婚伝説"
+    },
+    {
+      "time": "10:54:09",
+      "title": "Popular Song feat. Ariana Grande",
+      "artist": "MIKA"
+    },
+    {
+      "time": "10:57:21",
+      "title": "轍",
+      "artist": "コブクロ"
+    },
+    {
+      "time": "11:01:44",
+      "title": "Christmas Without You",
+      "artist": "Ava Max"
+    },
+    {
+      "time": "11:04:27",
+      "title": "それなのに",
+      "artist": "Uru"
+    },
+    {
+      "time": "11:09:36",
+      "title": "幸せについて、僕が考えたこと",
+      "artist": "優里"
+    },
+    {
+      "time": "11:13:13",
+      "title": "Desperado",
+      "artist": "Eagles"
+    },
+    {
+      "time": "11:16:37",
+      "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+      "artist": "Mr.Children"
+    },
+    {
+      "time": "11:20:59",
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "The Jackson 5"
+    },
+    {
+      "time": "11:23:48",
+      "title": "Just missed the train",
+      "artist": "Trine Rein"
+    },
+    {
+      "time": "11:29:33",
+      "title": "もしも雪なら",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "11:34:37",
+      "title": "Burn the Witch",
+      "artist": "Radiohead"
+    },
+    {
+      "time": "11:38:11",
+      "title": "Someday, Somewhere",
+      "artist": "Jungle"
+    },
+    {
+      "time": "11:40:35",
+      "title": "Polytope",
+      "artist": "三浦大知"
+    },
+    {
+      "time": "11:45:54",
+      "title": "You Make It Feel Like Christmas feat. Blake Shelton",
+      "artist": "Gwen Stefani"
+    },
+    {
+      "time": "11:49:35",
+      "title": "YOAKE",
+      "artist": "NiziU"
+    },
+    {
+      "time": "11:52:45",
+      "title": "In The End",
+      "artist": "Sheryl Crow"
+    },
+    {
+      "time": "11:56:50",
+      "title": "まゆみ",
+      "artist": "KAN"
+    },
+    {
+      "time": "12:00:13",
+      "title": "Woven City",
+      "artist": "ナオト・インティライミ"
+    },
+    {
+      "time": "12:03:01",
+      "title": "I Believe I Can Fly",
+      "artist": "R. Kelly"
+    },
+    {
+      "time": "12:09:16",
+      "title": "Get Back in Love",
+      "artist": "山下達郎"
+    },
+    {
+      "time": "12:13:25",
+      "title": "Afterglow",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "time": "12:16:21",
+      "title": "Darling",
+      "artist": "西野カナ"
+    },
+    {
+      "time": "12:20:27",
+      "title": "Happy Now",
+      "artist": "Zedd & Elley Duhe"
+    },
+    {
+      "time": "12:23:42",
+      "title": "Revival",
+      "artist": "スキマスイッチ"
+    },
+    {
+      "time": "12:29:18",
+      "title": "DEAR...again",
+      "artist": "広瀬香美"
+    },
+    {
+      "time": "12:34:46",
+      "title": "Saturday In The Park",
+      "artist": "Chicago"
+    },
+    {
+      "time": "12:38:30",
+      "title": "ハレルヤ",
+      "artist": "Do As Infinity"
+    },
+    {
+      "time": "12:42:10",
+      "title": "You Deserve It All ",
+      "artist": "John Legend"
+    },
+    {
+      "time": "12:45:17",
+      "title": "AFTER RAIN",
+      "artist": "eill"
+    },
+    {
+      "time": "12:49:16",
+      "title": "クリスマスソング",
+      "artist": "back number"
+    },
+    {
+      "time": "12:54:46",
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "12:57:46",
+      "title": "PEACE feat. WILYWNKA",
+      "artist": "SIRUP"
+    },
+    {
+      "time": "13:01:24",
+      "title": "アイデンティティ",
+      "artist": "サカナクション"
+    },
+    {
+      "time": "13:05:26",
+      "title": "Minority",
+      "artist": "Green Day"
+    },
+    {
+      "time": "13:09:25",
+      "title": "You feat. UMI",
+      "artist": "藤井風"
+    },
+    {
+      "time": "13:13:59",
+      "title": "Please Come Home for Christmas",
+      "artist": "Jon Bon Jovi"
+    },
+    {
+      "time": "13:16:46",
+      "title": "LOVEマシーン",
+      "artist": "モーニング娘。"
+    },
+    {
+      "time": "13:21:41",
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy"
+    },
+    {
+      "time": "13:25:18",
+      "title": "残響散歌",
+      "artist": "Aimer"
+    },
+    {
+      "time": "13:29:28",
+      "title": "Period",
+      "artist": "iri"
+    },
+    {
+      "time": "13:32:49",
+      "title": "Everytime You Go Away",
+      "artist": "Paul Young"
+    },
+    {
+      "time": "13:37:04",
+      "title": "ハッピークリスマス",
+      "artist": "AI"
+    },
+    {
+      "time": "13:42:17",
+      "title": "そんなヒロシに騙されて",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "13:45:20",
+      "title": "Mama feat. William Singe",
+      "artist": "Jonas Blue"
+    },
+    {
+      "time": "13:49:27",
+      "title": "Motivation",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "13:53:15",
+      "title": "ラストシーン",
+      "artist": "菅田将暉"
+    },
+    {
+      "time": "13:57:35",
+      "title": "The Look",
+      "artist": "Roxette"
+    },
+    {
+      "time": "14:01:19",
+      "title": "Sally",
+      "artist": "LOVE PSYCHEDELICO"
+    },
+    {
+      "time": "14:04:41",
+      "title": "When You Wish Upon A Star",
+      "artist": "Billy Joel"
+    },
+    {
+      "time": "14:09:33",
+      "title": "Tom and Jerry",
+      "artist": "John Mayer"
+    },
+    {
+      "time": "14:13:14",
+      "title": "White Christmas",
+      "artist": "MISIA"
+    },
+    {
+      "time": "14:15:11",
+      "title": "Runaway Train",
+      "artist": "Soul Asylum"
+    },
+    {
+      "time": "14:19:19",
+      "title": "夜鷹 - Yodaka",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "14:22:33",
+      "title": "Sky High",
+      "artist": "Jigsaw"
+    },
+    {
+      "time": "14:25:15",
+      "title": "Sweet but Psycho",
+      "artist": "Ava Max"
+    },
+    {
+      "time": "14:29:28",
+      "title": "涙の河",
+      "artist": "羊文学 & くるり"
+    },
+    {
+      "time": "14:33:40",
+      "title": "Ay, Ay, Ay It's Christmas",
+      "artist": "Ricky Martin"
+    },
+    {
+      "time": "14:36:32",
+      "title": "Choo Choo TRAIN",
+      "artist": "EXILE"
+    },
+    {
+      "time": "14:41:07",
+      "title": "Drive Safe. ",
+      "artist": "Myles Smith & Niall Horan"
+    },
+    {
+      "time": "14:44:22",
+      "title": "ロッヂで待つクリスマス",
+      "artist": "松任谷由実"
+    },
+    {
+      "time": "14:49:31",
+      "title": "King",
+      "artist": "Years & Years"
+    },
+    {
+      "time": "14:52:58",
+      "title": "Don!!",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "14:56:40",
+      "title": "Sweet Child O'mine",
+      "artist": "Sheryl Crow"
+    },
+    {
+      "time": "15:03:12",
+      "title": "COLORS",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "15:07:04",
+      "title": "I Don't Think That I Like Her",
+      "artist": "Charlie Puth"
+    },
+    {
+      "time": "15:11:19",
+      "title": "キツネノボタン",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "15:15:05",
+      "title": "My Sharona",
+      "artist": "The Knack"
+    },
+    {
+      "time": "15:19:50",
+      "title": "Smile",
+      "artist": "Suchmos"
+    },
+    {
+      "time": "15:23:47",
+      "title": "今日という日を",
+      "artist": "Uru"
+    },
+    {
+      "time": "15:29:26",
+      "title": "VENUS",
+      "artist": "大橋トリオ"
+    },
+    {
+      "time": "15:34:51",
+      "title": "Please Come Home For Christmas",
+      "artist": "Eagles"
+    },
+    {
+      "time": "15:37:43",
+      "title": "Yellow Brick Road",
+      "artist": "ONE OR EIGHT"
+    },
+    {
+      "time": "15:40:25",
+      "title": "(Just Like) Starting Over",
+      "artist": "John Lennon & Yoko Ono"
+    },
+    {
+      "time": "15:44:13",
+      "title": "ポリリズム",
+      "artist": "Perfume"
+    },
+    {
+      "time": "15:49:29",
+      "title": "Winter Bells",
+      "artist": "倉木麻衣"
+    },
+    {
+      "time": "15:53:57",
+      "title": "Patient Zero",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "15:57:36",
+      "title": "How do you feel now?",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "16:01:19",
+      "title": "Sisters",
+      "artist": "SCANDAL"
+    },
+    {
+      "time": "16:05:17",
+      "title": "Anyone",
+      "artist": "Justin Bieber"
+    },
+    {
+      "time": "16:09:36",
+      "title": "Dancing On The Wall",
+      "artist": "MUNA"
+    },
+    {
+      "time": "16:13:20",
+      "title": "ビリーヴ",
+      "artist": "GReeeeN"
+    },
+    {
+      "time": "16:18:05",
+      "title": "It's Not Christmas Till Somebady Cries",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "16:20:54",
+      "title": "咲き誇れ",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "16:24:54",
+      "title": "When",
+      "artist": "Shania Twain"
+    },
+    {
+      "time": "16:29:40",
+      "title": "気まぐれ",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "16:33:06",
+      "title": "Do They Know It's Christmas?",
+      "artist": "Band Aid"
+    },
+    {
+      "time": "16:36:50",
+      "title": "雨音",
+      "artist": "久保田利伸"
+    },
+    {
+      "time": "16:40:52",
+      "title": "Zombie Lady",
+      "artist": "Damiano David"
+    },
+    {
+      "time": "16:43:55",
+      "title": "雪のクリスマス",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "16:49:42",
+      "title": "toxic till the end",
+      "artist": "ROSE"
+    },
+    {
+      "time": "16:52:14",
+      "title": "あまりにも素敵な夜だから",
+      "artist": "[Alexandros]"
+    },
+    {
+      "time": "16:56:04",
+      "title": "Bette Davis Eyes",
+      "artist": "Kim Carnes"
+    },
+    {
+      "time": "17:10:12",
+      "title": "Supermarket",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "17:14:36",
+      "title": "The Best Things in Life Are Free",
+      "artist": "Luther Vandross & Janet Jackson"
+    },
+    {
+      "time": "17:19:07",
+      "title": "Blissful",
+      "artist": "BE:FIRST"
+    },
+    {
+      "time": "17:22:28",
+      "title": "Love Sensation",
+      "artist": "Madonna"
+    },
+    {
+      "time": "17:26:13",
+      "title": "いつかのメリークリスマス",
+      "artist": "B'z"
+    },
+    {
+      "time": "17:31:43",
+      "title": "終わりのない空",
+      "artist": "秦基博"
+    },
+    {
+      "time": "17:36:05",
+      "title": "Payphone feat. Wiz Khalifa",
+      "artist": "Maroon 5"
+    },
+    {
+      "time": "17:39:52",
+      "title": "グッタイム",
+      "artist": "Snow Man"
+    },
+    {
+      "time": "17:43:08",
+      "title": "Miss Me Blind",
+      "artist": "Culture Club"
+    },
+    {
+      "time": "17:47:35",
+      "title": "沫雪",
+      "artist": "yama"
+    },
+    {
+      "time": "17:50:35",
+      "title": "Little Drummer Boy",
+      "artist": "Chicago"
+    },
+    {
+      "time": "17:54:25",
+      "title": "My Love",
+      "artist": "Julio Iglesias with Stevie Wonder"
+    },
+    {
+      "time": "18:00:28",
+      "title": "Umm",
+      "artist": "sumika"
+    },
+    {
+      "time": "18:04:16",
+      "title": "Let It Be",
+      "artist": "The Beatles"
+    },
+    {
+      "time": "18:07:59",
+      "title": "純愛ラプソディ",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "18:12:29",
+      "title": "Happy For You",
+      "artist": "Lukas Graham"
+    },
+    {
+      "time": "18:16:09",
+      "title": "Always On My Mind",
+      "artist": "Pet Shop Boys"
+    },
+    {
+      "time": "18:19:51",
+      "title": "White Light",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "18:24:58",
+      "title": "The Christmas Song",
+      "artist": "Celine Dion"
+    },
+    {
+      "time": "18:29:05",
+      "title": "もしも運命の人がいるのなら",
+      "artist": "西野カナ"
+    },
+    {
+      "time": "18:34:29",
+      "title": "Shake It Off",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "18:38:02",
+      "title": "いいわけ",
+      "artist": "JUJU"
+    },
+    {
+      "time": "18:42:45",
+      "title": "Die With A Smile",
+      "artist": "Lady Gaga & Bruno Mars"
+    },
+    {
+      "time": "18:46:48",
+      "title": "メリッサ",
+      "artist": "ポルノグラフィティ"
+    },
+    {
+      "time": "18:51:07",
+      "title": "TABOO",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "18:54:35",
+      "title": "Two Hearts",
+      "artist": "Danny L Harle & Dua Lipa"
+    }
+  ]
+}

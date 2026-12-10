@@ -1,0 +1,781 @@
+{
+  "date": "2026-12-10",
+  "fetchedAt": "2026-12-10T01:13:11.686Z",
+  "plays": [
+    {
+      "time": "08:30:14",
+      "title": "Winter Bells",
+      "artist": "倉木麻衣"
+    },
+    {
+      "time": "08:34:42",
+      "title": "Opposites Attract",
+      "artist": "Paula Abdul"
+    },
+    {
+      "time": "08:38:48",
+      "title": "カナリア",
+      "artist": "ゆず"
+    },
+    {
+      "time": "08:42:30",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley"
+    },
+    {
+      "time": "08:46:16",
+      "title": "Manchild",
+      "artist": "Sabrina Carpenter"
+    },
+    {
+      "time": "08:49:35",
+      "title": "運命さがし",
+      "artist": "マカロニえんぴつ"
+    },
+    {
+      "time": "08:52:53",
+      "title": "Please Come Home For Christmas",
+      "artist": "Eagles"
+    },
+    {
+      "time": "08:55:45",
+      "title": "You're the Only...",
+      "artist": "小野正利"
+    },
+    {
+      "time": "09:00:12",
+      "title": "青い空と赤い花",
+      "artist": "今井美樹"
+    },
+    {
+      "time": "09:03:13",
+      "title": "Go West",
+      "artist": "Pet Shop Boys"
+    },
+    {
+      "time": "09:09:09",
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "09:12:08",
+      "title": "二時間だけのバカンス feat. 椎名林檎",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "09:16:44",
+      "title": "Dance With My Mistakes",
+      "artist": "Lola Amour"
+    },
+    {
+      "time": "09:19:35",
+      "title": "She Drives Me Crazy",
+      "artist": "Fine Young Cannibals"
+    },
+    {
+      "time": "09:22:59",
+      "title": "風になる",
+      "artist": "さらさ"
+    },
+    {
+      "time": "09:26:05",
+      "title": "White Christmas",
+      "artist": "MISIA"
+    },
+    {
+      "time": "09:29:13",
+      "title": "DEAR...again",
+      "artist": "広瀬香美"
+    },
+    {
+      "time": "09:34:41",
+      "title": "You're the Best Thing About Me",
+      "artist": "U2"
+    },
+    {
+      "time": "09:38:20",
+      "title": "KILLA",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "09:41:20",
+      "title": "Dust in the Wind",
+      "artist": "Kansas"
+    },
+    {
+      "time": "09:44:31",
+      "title": "Wonderland",
+      "artist": "iri"
+    },
+    {
+      "time": "09:49:15",
+      "title": "Wintertime",
+      "artist": "Norah Jones"
+    },
+    {
+      "time": "09:52:55",
+      "title": "涙の河",
+      "artist": "羊文学 & くるり"
+    },
+    {
+      "time": "09:57:07",
+      "title": "Back To You",
+      "artist": "Selena Gomez"
+    },
+    {
+      "time": "10:00:29",
+      "title": "Don't Go Breaking My Heart",
+      "artist": "Elton John & Kiki Dee"
+    },
+    {
+      "time": "10:04:38",
+      "title": "ぼくらのネットワーク",
+      "artist": "DAOKO×中田ヤスタカ"
+    },
+    {
+      "time": "10:09:20",
+      "title": "Dai Dai",
+      "artist": "Shakira & Burna Boy"
+    },
+    {
+      "time": "10:12:58",
+      "title": "クリスマス",
+      "artist": "JUDY AND MARY"
+    },
+    {
+      "time": "10:17:06",
+      "title": "More Than Words",
+      "artist": "Extreme"
+    },
+    {
+      "time": "10:20:38",
+      "title": "Is It Just Me? feat. Charlie Puth",
+      "artist": "Sasha Sloan"
+    },
+    {
+      "time": "10:23:07",
+      "title": "Voyage",
+      "artist": "浜崎あゆみ"
+    },
+    {
+      "time": "10:29:17",
+      "title": "サウダージ",
+      "artist": "ポルノグラフィティ"
+    },
+    {
+      "time": "10:33:26",
+      "title": "When You Wish Upon A Star",
+      "artist": "Billy Joel"
+    },
+    {
+      "time": "10:37:00",
+      "title": "向日葵",
+      "artist": "Ado"
+    },
+    {
+      "time": "10:41:11",
+      "title": "Dancing On The Wall",
+      "artist": "MUNA"
+    },
+    {
+      "time": "10:44:55",
+      "title": "恋のバカンス",
+      "artist": "小野リサ"
+    },
+    {
+      "time": "10:49:19",
+      "title": "TABOO",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "10:52:46",
+      "title": "EDIE CELINE",
+      "artist": "MAX"
+    },
+    {
+      "time": "10:55:44",
+      "title": "NOW U KNOW",
+      "artist": "BE:FIRST"
+    },
+    {
+      "time": "10:58:38",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande"
+    },
+    {
+      "time": "11:01:57",
+      "title": "花になれ",
+      "artist": "flumpool"
+    },
+    {
+      "time": "11:09:31",
+      "title": "We've Saved the Best for Last",
+      "artist": "Kenny G"
+    },
+    {
+      "time": "11:13:37",
+      "title": "Umm",
+      "artist": "sumika"
+    },
+    {
+      "time": "11:17:24",
+      "title": "Have You Never Been Mellow",
+      "artist": "Olivia Newton-John"
+    },
+    {
+      "time": "11:20:48",
+      "title": "DESTINY",
+      "artist": "松任谷由実"
+    },
+    {
+      "time": "11:25:11",
+      "title": "Little Things",
+      "artist": "ABBA"
+    },
+    {
+      "time": "11:29:26",
+      "title": "White Light",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "11:34:32",
+      "title": "Circles",
+      "artist": "Post Malone"
+    },
+    {
+      "time": "11:37:59",
+      "title": "Patient Zero",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "11:41:38",
+      "title": "Heaven Only Knows",
+      "artist": "CHEMISTRY"
+    },
+    {
+      "time": "11:45:30",
+      "title": "Please Come Home for Christmas",
+      "artist": "Jon Bon Jovi"
+    },
+    {
+      "time": "11:49:29",
+      "title": "The Boyz",
+      "artist": "MONKEY MAJIK"
+    },
+    {
+      "time": "11:52:34",
+      "title": "Hold My Hand",
+      "artist": "Jess Glynne"
+    },
+    {
+      "time": "11:56:15",
+      "title": "サンキュー!!",
+      "artist": "HOME MADE 家族"
+    },
+    {
+      "time": "12:00:14",
+      "title": "Stella",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "12:03:58",
+      "title": "Never Gonna Let You Go",
+      "artist": "Sergio Mendes"
+    },
+    {
+      "time": "12:09:15",
+      "title": "オリビアを聴きながら",
+      "artist": "杏里"
+    },
+    {
+      "time": "12:13:42",
+      "title": "What Do You Mean?",
+      "artist": "Justin Bieber"
+    },
+    {
+      "time": "12:17:00",
+      "title": "ら・ら・ら",
+      "artist": "大黒摩季"
+    },
+    {
+      "time": "12:21:20",
+      "title": "Anyone",
+      "artist": "Justin Bieber"
+    },
+    {
+      "time": "12:24:24",
+      "title": "breakfast",
+      "artist": "Mrs. GREEN APPLE"
+    },
+    {
+      "time": "12:29:19",
+      "title": "遠い街のどこかで",
+      "artist": "中山美穂"
+    },
+    {
+      "time": "12:35:07",
+      "title": "La Isla Bonita",
+      "artist": "Madonna"
+    },
+    {
+      "time": "12:38:35",
+      "title": "大空と大地の中で",
+      "artist": "松山千春"
+    },
+    {
+      "time": "12:42:28",
+      "title": "Christmas (Baby Please Come Home) ",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "12:44:53",
+      "title": "Day of the green",
+      "artist": "大橋トリオ"
+    },
+    {
+      "time": "12:49:19",
+      "title": "もしも雪なら",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "12:54:23",
+      "title": "A Good Day",
+      "artist": "Anderson .Paak & Cordae"
+    },
+    {
+      "time": "12:56:46",
+      "title": "バブル - Bubble",
+      "artist": "tuki."
+    },
+    {
+      "time": "12:59:59",
+      "title": "さよなら",
+      "artist": "オフコース"
+    },
+    {
+      "time": "13:04:48",
+      "title": "Shivers",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "time": "13:09:26",
+      "title": "Missing",
+      "artist": "BE:FIRST"
+    },
+    {
+      "time": "13:12:11",
+      "title": "Do They Know It's Christmas?",
+      "artist": "Band Aid"
+    },
+    {
+      "time": "13:15:56",
+      "title": "アイネクライネ",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "13:20:38",
+      "title": "The Wave",
+      "artist": "Jungle"
+    },
+    {
+      "time": "13:23:53",
+      "title": "恥ずかしいか青春は",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "13:29:27",
+      "title": "マスク・ド・カメロ",
+      "artist": "ポルノグラフィティ"
+    },
+    {
+      "time": "13:33:13",
+      "title": "Take It On The Run",
+      "artist": "REO Speedwagon"
+    },
+    {
+      "time": "13:37:06",
+      "title": "クリスマスがやってくる",
+      "artist": "スキマスイッチ"
+    },
+    {
+      "time": "13:40:59",
+      "title": "COLORS",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "13:44:51",
+      "title": "Angel feat. Rayvon",
+      "artist": "Shaggy"
+    },
+    {
+      "time": "13:49:30",
+      "title": "Her feat. Pharrell Williams",
+      "artist": "John Legend"
+    },
+    {
+      "time": "13:52:10",
+      "title": "Shake & Shake",
+      "artist": "sumika"
+    },
+    {
+      "time": "13:56:12",
+      "title": "What You Won't Do for Love ",
+      "artist": "Bobby Caldwell"
+    },
+    {
+      "time": "14:00:42",
+      "title": "メリクリ",
+      "artist": "BOA"
+    },
+    {
+      "time": "14:05:30",
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "artist": "The Jackson 5"
+    },
+    {
+      "time": "14:09:38",
+      "title": "Tom and Jerry",
+      "artist": "John Mayer"
+    },
+    {
+      "time": "14:13:18",
+      "title": "クリスマスソング",
+      "artist": "back number"
+    },
+    {
+      "time": "14:18:49",
+      "title": "Reach",
+      "artist": "Gloria Estefan"
+    },
+    {
+      "time": "14:22:32",
+      "title": "心をとめないで",
+      "artist": "ゆず "
+    },
+    {
+      "time": "14:25:19",
+      "title": "More Than A Woman",
+      "artist": "Bee Gees"
+    },
+    {
+      "time": "14:29:35",
+      "title": "幸せについて、僕が考えたこと",
+      "artist": "優里"
+    },
+    {
+      "time": "14:33:12",
+      "title": "Wonderful Christmastime",
+      "artist": "Paul McCartney"
+    },
+    {
+      "time": "14:36:53",
+      "title": "Mequede",
+      "artist": "石塚隆充"
+    },
+    {
+      "time": "14:41:24",
+      "title": "expectations feat. Chappell Roan",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "14:45:03",
+      "title": "Sally",
+      "artist": "LOVE PSYCHEDELICO"
+    },
+    {
+      "time": "14:49:37",
+      "title": "Our Song",
+      "artist": "Anne-Marie & Niall Horan"
+    },
+    {
+      "time": "14:52:12",
+      "title": "ばかまじめ",
+      "artist": "Creepy Nuts×Ayase×幾田りら"
+    },
+    {
+      "time": "14:55:01",
+      "title": "California Dreamin'",
+      "artist": "The Mamas & the Papas"
+    },
+    {
+      "time": "14:57:34",
+      "title": "Ay, Ay, Ay It's Christmas",
+      "artist": "Ricky Martin"
+    },
+    {
+      "time": "15:03:12",
+      "title": "そんなヒロシに騙されて",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "15:06:15",
+      "title": "Clearest Blue",
+      "artist": "CHVRCHES"
+    },
+    {
+      "time": "15:11:14",
+      "title": "見知らぬ糸",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "15:15:13",
+      "title": "Would I Lie to You?",
+      "artist": "Charles & Eddie"
+    },
+    {
+      "time": "15:19:39",
+      "title": "PEACE feat. WILYWNKA",
+      "artist": "SIRUP"
+    },
+    {
+      "time": "15:23:17",
+      "title": "プロローグ",
+      "artist": "Uru"
+    },
+    {
+      "time": "15:29:17",
+      "title": "日常",
+      "artist": "Official髭男dism"
+    },
+    {
+      "time": "15:34:52",
+      "title": "Merry Christmas",
+      "artist": "Ed Sheeran & Elton John"
+    },
+    {
+      "time": "15:38:14",
+      "title": "フラグメンツ",
+      "artist": "秦基博"
+    },
+    {
+      "time": "15:41:42",
+      "title": "Sky High",
+      "artist": "Jigsaw"
+    },
+    {
+      "time": "15:44:24",
+      "title": "サヨナラ",
+      "artist": "GAO"
+    },
+    {
+      "time": "15:49:16",
+      "title": "いつかのメリークリスマス",
+      "artist": "B'z"
+    },
+    {
+      "time": "15:54:38",
+      "title": "Champagne",
+      "artist": "Remi Wolf"
+    },
+    {
+      "time": "15:58:05",
+      "title": "リメンバー・ミー feat. 東京スカパラダイスオーケストラ",
+      "artist": "シシドカフカ"
+    },
+    {
+      "time": "16:00:58",
+      "title": "きっと忘れない",
+      "artist": "ZARD"
+    },
+    {
+      "time": "16:04:54",
+      "title": "Hurt Me",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "16:09:20",
+      "title": "Danceteria",
+      "artist": "Madonna"
+    },
+    {
+      "time": "16:13:14",
+      "title": "いつかきっと",
+      "artist": "ナオト・インティライミ"
+    },
+    {
+      "time": "16:18:03",
+      "title": "It's Not Christmas Till Somebady Cries",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "16:20:51",
+      "title": "灰色",
+      "artist": "大森元貴"
+    },
+    {
+      "time": "16:24:51",
+      "title": "I Only Want to Be with You",
+      "artist": "Bay City Rollers"
+    },
+    {
+      "time": "16:29:25",
+      "title": "好きでいて",
+      "artist": "Ado"
+    },
+    {
+      "time": "16:33:25",
+      "title": "On Christmas Day",
+      "artist": "Bryan Adams"
+    },
+    {
+      "time": "16:37:01",
+      "title": "KISS",
+      "artist": "Princess Princess"
+    },
+    {
+      "time": "16:41:20",
+      "title": "Training Season",
+      "artist": "Dua Lipa"
+    },
+    {
+      "time": "16:44:47",
+      "title": "Can't Wait 'Til Christmas",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "16:49:30",
+      "title": "That's Me",
+      "artist": "ABBA"
+    },
+    {
+      "time": "16:52:37",
+      "title": "Punch Drunk Love",
+      "artist": "LUCKY TAPES"
+    },
+    {
+      "time": "16:56:04",
+      "title": "Touch",
+      "artist": "Little Mix"
+    },
+    {
+      "time": "17:10:12",
+      "title": "キツネノボタン",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "17:13:58",
+      "title": "Runaway",
+      "artist": "Janet Jackson"
+    },
+    {
+      "time": "17:17:28",
+      "title": "ピースサイン",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "17:21:20",
+      "title": "Boogie's in My Soul",
+      "artist": "Chaka Khan & Snoop Dogg"
+    },
+    {
+      "time": "17:24:55",
+      "title": "Kissin' Christmas (クリスマスだからじゃない) ",
+      "artist": "桑田佳祐 & His Friends"
+    },
+    {
+      "time": "17:31:59",
+      "title": "魔法の言葉 〜Would You Marry Me?〜",
+      "artist": "Do As Infinity"
+    },
+    {
+      "time": "17:36:17",
+      "title": "All I Have feat. LL Cool J",
+      "artist": "Jennifer Lopez"
+    },
+    {
+      "time": "17:40:28",
+      "title": "カゲボウシ",
+      "artist": "スガシカオ"
+    },
+    {
+      "time": "17:44:43",
+      "title": "From a Distance",
+      "artist": "Bette Midler"
+    },
+    {
+      "time": "17:49:13",
+      "title": "Mela!",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "17:53:07",
+      "title": "Happy Christmas (War Is Over)",
+      "artist": "John Lennon & Ono Yoko"
+    },
+    {
+      "time": "17:56:32",
+      "title": "Yellow Brick Road",
+      "artist": "ONE OR EIGHT"
+    },
+    {
+      "time": "18:00:28",
+      "title": "さながらロンリー",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "18:03:25",
+      "title": "High Enough",
+      "artist": "Damn Yankees"
+    },
+    {
+      "time": "18:08:02",
+      "title": "駅",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "18:12:41",
+      "title": "Roots (The Fruit Of Many)",
+      "artist": "LSK"
+    },
+    {
+      "time": "18:17:11",
+      "title": "Love Makes Things Happen",
+      "artist": "Pebbles & Babyface"
+    },
+    {
+      "time": "18:22:08",
+      "title": "ロッヂで待つクリスマス",
+      "artist": "松任谷由実"
+    },
+    {
+      "time": "18:26:03",
+      "title": "It's Christmas All Over The World",
+      "artist": "Sheena Easton"
+    },
+    {
+      "time": "18:30:44",
+      "title": "誰より好きなのに",
+      "artist": "古内東子"
+    },
+    {
+      "time": "18:35:12",
+      "title": "New York City",
+      "artist": "Owl City"
+    },
+    {
+      "time": "18:38:46",
+      "title": "HAPPY BIRTHDAY",
+      "artist": "back number"
+    },
+    {
+      "time": "18:42:57",
+      "title": "Last Time I Say Sorry",
+      "artist": "Kane Brown & John Legend"
+    },
+    {
+      "time": "18:46:06",
+      "title": "結び",
+      "artist": "Ayumu Imazu"
+    },
+    {
+      "time": "18:49:27",
+      "title": "Goodbye Yesterday",
+      "artist": "今井美樹"
+    },
+    {
+      "time": "18:54:28",
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone"
+    }
+  ]
+}

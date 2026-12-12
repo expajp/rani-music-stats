@@ -2924,6 +2924,16 @@
       "releaseDate": "2019-03-15"
     }
   },
+  "aurora\tstarglow": {
+    "year": 2026,
+    "lookedUpAt": "2026-12-12T03:53:10.383Z",
+    "itunes": {
+      "trackId": 6825761904,
+      "trackName": "Aurora",
+      "artistName": "STARGLOW",
+      "releaseDate": "2026-11-16"
+    }
+  },
   "aurora tokio\taile the shota": {
     "year": 2022,
     "lookedUpAt": "2026-10-10T14:04:23.555Z",
@@ -5739,6 +5749,16 @@
       "releaseDate": "1989-09-01"
     }
   },
+  "continues\t星野源": {
+    "year": 2016,
+    "lookedUpAt": "2026-12-12T03:53:21.513Z",
+    "itunes": {
+      "trackId": 1444990837,
+      "trackName": "Continues",
+      "artistName": "星野源",
+      "releaseDate": "2016-10-05"
+    }
+  },
   "contrail\t安室奈美恵": {
     "year": 2017,
     "lookedUpAt": "2026-10-23T15:33:35.582Z",
@@ -6527,6 +6547,16 @@
       "trackName": "DEPARTURES",
       "artistName": "globe",
       "releaseDate": "1996-01-01"
+    }
+  },
+  "depends\txg": {
+    "year": 2026,
+    "lookedUpAt": "2026-12-12T03:53:25.226Z",
+    "itunes": {
+      "trackId": 6819551082,
+      "trackName": "DEPENDS",
+      "artistName": "XG",
+      "releaseDate": "2026-11-06"
     }
   },
   "desert rose\tsting": {
@@ -19164,6 +19194,16 @@
       "releaseDate": "2013-08-10"
     }
   },
+  "rock & roll pretty\tme:i": {
+    "year": 2026,
+    "lookedUpAt": "2026-12-12T03:53:17.857Z",
+    "itunes": {
+      "trackId": 6822186687,
+      "trackName": "Rock & Roll Pretty",
+      "artistName": "ME:I",
+      "releaseDate": "2026-11-30"
+    }
+  },
   "rock this party\ttimelesz": {
     "year": 2025,
     "lookedUpAt": "2026-10-10T15:14:28.608Z",
@@ -29022,6 +29062,16 @@
       "trackName": "クリスマス・ラブ(涙のあとには白い雪が降る)",
       "artistName": "サザンオールスターズ",
       "releaseDate": "1993-11-20"
+    }
+  },
+  "クリスマスchu\t中島健人": {
+    "year": 2026,
+    "lookedUpAt": "2026-12-12T03:53:14.185Z",
+    "itunes": {
+      "trackId": 6836201542,
+      "trackName": "クリスマスChu",
+      "artistName": "中島健人",
+      "releaseDate": "2026-12-04"
     }
   },
   "クリスマスイブ\t優里": {

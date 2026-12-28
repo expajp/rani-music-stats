@@ -1,0 +1,821 @@
+{
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T21:16:56.536Z",
+  "plays": [
+    {
+      "time": "08:01:14",
+      "title": "You feat. UMI",
+      "artist": "藤井風"
+    },
+    {
+      "time": "08:05:48",
+      "title": "Together Forever",
+      "artist": "Rick Astley"
+    },
+    {
+      "time": "08:10:12",
+      "title": "Waiting For You",
+      "artist": "Crystal Kay"
+    },
+    {
+      "time": "08:13:23",
+      "title": "Patient Zero",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "08:17:02",
+      "title": "決戦は金曜日",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "08:21:37",
+      "title": "I Don't Feel Like Dancin'",
+      "artist": "Scissor Sisters"
+    },
+    {
+      "time": "08:25:40",
+      "title": "虹",
+      "artist": "Aqua Timez"
+    },
+    {
+      "time": "08:31:07",
+      "title": "iloveitiloveitiloveit",
+      "artist": "Bella Kay"
+    },
+    {
+      "time": "08:34:07",
+      "title": "フリージア",
+      "artist": "Uru"
+    },
+    {
+      "time": "08:39:41",
+      "title": "This Is It (Orchestra Version) ",
+      "artist": "Michael Jackson"
+    },
+    {
+      "time": "08:44:31",
+      "title": "Like a Prayer",
+      "artist": "Madonna"
+    },
+    {
+      "time": "08:49:52",
+      "title": "AFTER RAIN",
+      "artist": "eill"
+    },
+    {
+      "time": "08:52:40",
+      "title": "Mamma Mia",
+      "artist": "ABBA"
+    },
+    {
+      "time": "08:56:03",
+      "title": "One Last Kiss",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "09:00:13",
+      "title": "マーメイド",
+      "artist": "水曜日のカンパネラ"
+    },
+    {
+      "time": "09:04:02",
+      "title": "Don't Be Cruel",
+      "artist": "Bobby Brown"
+    },
+    {
+      "time": "09:09:14",
+      "title": "I Love You",
+      "artist": "Snoh Aalegra"
+    },
+    {
+      "time": "09:12:26",
+      "title": "明日へ",
+      "artist": "MISIA"
+    },
+    {
+      "time": "09:16:59",
+      "title": "Save Your Tears (Remix)",
+      "artist": "The Weeknd & Ariana Grande"
+    },
+    {
+      "time": "09:20:02",
+      "title": "I Love Rock 'n' Roll",
+      "artist": "Joan Jett and The Blackhearts"
+    },
+    {
+      "time": "09:22:53",
+      "title": "swim?",
+      "artist": "KAITO"
+    },
+    {
+      "time": "09:26:03",
+      "title": "Made My Night",
+      "artist": "LE SSERAFIM"
+    },
+    {
+      "time": "09:29:16",
+      "title": "PLAYBACK",
+      "artist": "JUJU"
+    },
+    {
+      "time": "09:32:25",
+      "title": "Nothin' On You feat. Bruno Mars",
+      "artist": "B.o.B"
+    },
+    {
+      "time": "09:36:41",
+      "title": "My Voice, My Life",
+      "artist": "milet"
+    },
+    {
+      "time": "09:40:32",
+      "title": "Anytime",
+      "artist": "The Jets"
+    },
+    {
+      "time": "09:44:10",
+      "title": "Lost",
+      "artist": "yama"
+    },
+    {
+      "time": "09:49:15",
+      "title": "A Million Dreams",
+      "artist": "P!nk"
+    },
+    {
+      "time": "09:53:35",
+      "title": "心をとめないで",
+      "artist": "ゆず "
+    },
+    {
+      "time": "09:56:22",
+      "title": "Daylight",
+      "artist": "John Legend"
+    },
+    {
+      "time": "09:59:35",
+      "title": "Luka",
+      "artist": "Suzanne Vega"
+    },
+    {
+      "time": "10:03:19",
+      "title": "Borderless",
+      "artist": "家入レオ"
+    },
+    {
+      "time": "10:06:10",
+      "title": "Build a Bitch",
+      "artist": "Bella Poarch"
+    },
+    {
+      "time": "10:09:25",
+      "title": "Tom and Jerry",
+      "artist": "John Mayer"
+    },
+    {
+      "time": "10:13:05",
+      "title": "ライオン",
+      "artist": "ベリーグッドマン"
+    },
+    {
+      "time": "10:17:25",
+      "title": "Miss You Much",
+      "artist": "Janet Jackson"
+    },
+    {
+      "time": "10:21:13",
+      "title": "Never Give Up",
+      "artist": "Sia"
+    },
+    {
+      "time": "10:24:48",
+      "title": "モニカ",
+      "artist": "吉川晃司"
+    },
+    {
+      "time": "10:29:26",
+      "title": "Butterfly",
+      "artist": "木村カエラ"
+    },
+    {
+      "time": "10:33:32",
+      "title": "All My Friends",
+      "artist": "Madeon"
+    },
+    {
+      "time": "10:36:52",
+      "title": "いつかできるから今日できる",
+      "artist": "乃木坂46"
+    },
+    {
+      "time": "10:41:26",
+      "title": "Someday, Somewhere",
+      "artist": "Jungle"
+    },
+    {
+      "time": "10:43:49",
+      "title": "恋をしていたこと",
+      "artist": "JY"
+    },
+    {
+      "time": "10:49:29",
+      "title": "見知らぬ糸",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "10:53:28",
+      "title": "One, Two & 3",
+      "artist": "Galantis"
+    },
+    {
+      "time": "10:56:49",
+      "title": "勝利のうた",
+      "artist": "DIAMANTES"
+    },
+    {
+      "time": "11:01:54",
+      "title": "Royals",
+      "artist": "Lorde"
+    },
+    {
+      "time": "11:04:59",
+      "title": "Period",
+      "artist": "iri"
+    },
+    {
+      "time": "11:09:36",
+      "title": "Umm",
+      "artist": "sumika"
+    },
+    {
+      "time": "11:13:23",
+      "title": "Pure Shores",
+      "artist": "All Saints"
+    },
+    {
+      "time": "11:17:32",
+      "title": "Chase the Chance",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "11:21:39",
+      "title": "SOS",
+      "artist": "The Corrs"
+    },
+    {
+      "time": "11:25:01",
+      "title": "Night Fever",
+      "artist": "Bee Gees"
+    },
+    {
+      "time": "11:29:30",
+      "title": "Farewell",
+      "artist": "Superfly"
+    },
+    {
+      "time": "11:34:22",
+      "title": "Tough Love feat. Agnes, Vargas & Lagola",
+      "artist": "Avicii"
+    },
+    {
+      "time": "11:37:25",
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "11:40:25",
+      "title": "望遠のマーチ",
+      "artist": "BUMP OF CHICKEN"
+    },
+    {
+      "time": "11:44:34",
+      "title": "Chained To The Rhythm",
+      "artist": "Katy Perry"
+    },
+    {
+      "time": "11:49:35",
+      "title": "花になって - Be a flower",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "11:52:49",
+      "title": "Underdog",
+      "artist": "Alicia Keys"
+    },
+    {
+      "time": "11:56:10",
+      "title": "vogue",
+      "artist": "浜崎あゆみ"
+    },
+    {
+      "time": "12:00:13",
+      "title": "咲き誇れ",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "12:04:13",
+      "title": "Jump",
+      "artist": "Van Halen"
+    },
+    {
+      "time": "12:09:14",
+      "title": "Love so sweet",
+      "artist": "嵐"
+    },
+    {
+      "time": "12:13:53",
+      "title": "Despacito (Remix) feat. Justin Bieber ",
+      "artist": "Luis Fonsi & Daddy Yankee"
+    },
+    {
+      "time": "12:17:38",
+      "title": "トーキョー・ドライブ",
+      "artist": "土岐麻子"
+    },
+    {
+      "time": "12:20:59",
+      "title": "Home feat. Hikaru Utada",
+      "artist": "Charlie Puth"
+    },
+    {
+      "time": "12:24:38",
+      "title": "spotlight",
+      "artist": "高橋優"
+    },
+    {
+      "time": "12:29:20",
+      "title": "永遠(marriage ver.)",
+      "artist": "BENI"
+    },
+    {
+      "time": "12:34:15",
+      "title": "King of Wishful Thinking",
+      "artist": "Go West"
+    },
+    {
+      "time": "12:38:01",
+      "title": "気分上々↑↑",
+      "artist": "mihimaru GT"
+    },
+    {
+      "time": "12:41:43",
+      "title": "19 in 99",
+      "artist": "Nick Carter"
+    },
+    {
+      "time": "12:45:05",
+      "title": "風になる",
+      "artist": "さらさ"
+    },
+    {
+      "time": "12:49:23",
+      "title": "あなたのように",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "12:53:15",
+      "title": "Drive Safe. ",
+      "artist": "Myles Smith & Niall Horan"
+    },
+    {
+      "time": "12:56:29",
+      "title": "Destiny Journeys",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "13:00:22",
+      "title": "夜空に咲く花",
+      "artist": "MEGARYU"
+    },
+    {
+      "time": "13:04:16",
+      "title": "Story of My Life",
+      "artist": "One Direction"
+    },
+    {
+      "time": "13:09:32",
+      "title": "運命さがし",
+      "artist": "マカロニえんぴつ"
+    },
+    {
+      "time": "13:12:49",
+      "title": "The Way feat. Mac Miller",
+      "artist": "Ariana Grande"
+    },
+    {
+      "time": "13:16:30",
+      "title": "ライディーン",
+      "artist": "YMO"
+    },
+    {
+      "time": "13:20:45",
+      "title": "The Wave",
+      "artist": "Jungle"
+    },
+    {
+      "time": "13:24:00",
+      "title": "インフルエンサー",
+      "artist": "乃木坂46"
+    },
+    {
+      "time": "13:29:34",
+      "title": "Day of the green",
+      "artist": "大橋トリオ"
+    },
+    {
+      "time": "13:32:50",
+      "title": "Your Wildest Dreams",
+      "artist": "Moody Blues"
+    },
+    {
+      "time": "13:37:27",
+      "title": "オールドファッション",
+      "artist": "back number"
+    },
+    {
+      "time": "13:41:29",
+      "title": "モンロー・ウォーク",
+      "artist": "南佳孝"
+    },
+    {
+      "time": "13:44:54",
+      "title": "What I Like About You feat. Theresa Rex",
+      "artist": "Jonas Blue"
+    },
+    {
+      "time": "13:49:38",
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone"
+    },
+    {
+      "time": "13:53:29",
+      "title": "パラボラ",
+      "artist": "Official髭男dism"
+    },
+    {
+      "time": "13:58:21",
+      "title": "Leather and Lace",
+      "artist": "Stevie Nicks and Don Henley"
+    },
+    {
+      "time": "14:01:57",
+      "title": "コメット",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "14:05:51",
+      "title": "Kings & Queens",
+      "artist": "Ava Max"
+    },
+    {
+      "time": "14:09:44",
+      "title": "expectations feat. Chappell Roan",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "14:13:23",
+      "title": "若い広場",
+      "artist": "桑田佳祐"
+    },
+    {
+      "time": "14:17:34",
+      "title": "The Lion Sleeps Tonight ",
+      "artist": "The Tokens"
+    },
+    {
+      "time": "14:20:07",
+      "title": "TABOO",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "14:23:34",
+      "title": "Abracadabra",
+      "artist": "Steve Miller Band"
+    },
+    {
+      "time": "14:29:45",
+      "title": "Yellow Brick Road",
+      "artist": "ONE OR EIGHT"
+    },
+    {
+      "time": "14:32:27",
+      "title": "Me Too",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "14:35:24",
+      "title": "TOKIO",
+      "artist": "沢田研二"
+    },
+    {
+      "time": "14:39:40",
+      "title": "Champagne",
+      "artist": "Remi Wolf"
+    },
+    {
+      "time": "14:43:07",
+      "title": "ナラタージュ",
+      "artist": "adieu"
+    },
+    {
+      "time": "14:49:48",
+      "title": "Sugar",
+      "artist": "Maroon 5"
+    },
+    {
+      "time": "14:53:38",
+      "title": "差し色",
+      "artist": "Bialystocks"
+    },
+    {
+      "time": "14:56:29",
+      "title": "Real Love",
+      "artist": "Jody Watley"
+    },
+    {
+      "time": "15:03:12",
+      "title": "HELLO",
+      "artist": "福山雅治"
+    },
+    {
+      "time": "15:07:06",
+      "title": "2002",
+      "artist": "Anne-Marie"
+    },
+    {
+      "time": "15:11:19",
+      "title": "大空港",
+      "artist": "離婚伝説"
+    },
+    {
+      "time": "15:15:59",
+      "title": "I'll Never Get Over You Getting Over Me",
+      "artist": "Expose"
+    },
+    {
+      "time": "15:19:33",
+      "title": "KILLA",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "15:22:33",
+      "title": "Biscuit",
+      "artist": "ちゃんみな"
+    },
+    {
+      "time": "15:25:54",
+      "title": "What a Wonderful World",
+      "artist": "Louis Armstrong"
+    },
+    {
+      "time": "15:29:20",
+      "title": "Ordinary days",
+      "artist": "milet"
+    },
+    {
+      "time": "15:33:42",
+      "title": "Girlfriend",
+      "artist": "Avril Lavigne"
+    },
+    {
+      "time": "15:37:13",
+      "title": "好きでいて",
+      "artist": "Ado"
+    },
+    {
+      "time": "15:41:13",
+      "title": "Lost In Your Eyes",
+      "artist": "Debbie Gibson"
+    },
+    {
+      "time": "15:44:39",
+      "title": "カナリア諸島にて",
+      "artist": "大滝詠一"
+    },
+    {
+      "time": "15:49:25",
+      "title": "帰ろう",
+      "artist": "藤井風"
+    },
+    {
+      "time": "15:53:57",
+      "title": "Danceteria",
+      "artist": "Madonna"
+    },
+    {
+      "time": "15:57:50",
+      "title": "エメラルド",
+      "artist": "back number"
+    },
+    {
+      "time": "16:01:30",
+      "title": "Time after time〜花舞う街で〜",
+      "artist": "倉木麻衣"
+    },
+    {
+      "time": "16:05:23",
+      "title": "Material Lover",
+      "artist": "Sienna Spiro"
+    },
+    {
+      "time": "16:09:30",
+      "title": "Two Hearts",
+      "artist": "Danny L Harle & Dua Lipa"
+    },
+    {
+      "time": "16:13:20",
+      "title": "瑠璃色の地球",
+      "artist": "松田聖子"
+    },
+    {
+      "time": "16:17:35",
+      "title": "Try Everything",
+      "artist": "Shakira"
+    },
+    {
+      "time": "16:20:44",
+      "title": "灰色",
+      "artist": "大森元貴"
+    },
+    {
+      "time": "16:24:44",
+      "title": "Bad Boy",
+      "artist": "Miami Sound Machine"
+    },
+    {
+      "time": "16:29:32",
+      "title": "フラグメンツ",
+      "artist": "秦基博"
+    },
+    {
+      "time": "16:33:00",
+      "title": "Telephone feat. Beyonce",
+      "artist": "Lady Gaga"
+    },
+    {
+      "time": "16:36:37",
+      "title": "愛を語るより口づけをかわそう",
+      "artist": "WANDS"
+    },
+    {
+      "time": "16:40:57",
+      "title": "Heartbeat Song",
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "time": "16:44:12",
+      "title": "僕にはどうしてわかるんだろう",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "16:49:36",
+      "title": "All She Wanna Do feat. Saweetie",
+      "artist": "John Legend"
+    },
+    {
+      "time": "16:52:46",
+      "title": "陰ニモ日向ニモ",
+      "artist": "Travis Japan"
+    },
+    {
+      "time": "16:55:38",
+      "title": "Girl You Know It's True",
+      "artist": "Milli Vanilli"
+    },
+    {
+      "time": "17:10:12",
+      "title": "夕星-ゆうづつ-",
+      "artist": "RADWIMPS"
+    },
+    {
+      "time": "17:14:43",
+      "title": "I'm Overjoyed",
+      "artist": "Nona Gaye"
+    },
+    {
+      "time": "17:18:20",
+      "title": "ビーナスベルト",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "17:23:39",
+      "title": "Motivation",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "17:27:27",
+      "title": "まちがいさがし",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "17:31:51",
+      "title": "PIECE OF MY WISH",
+      "artist": "今井美樹"
+    },
+    {
+      "time": "17:37:16",
+      "title": "Malibu",
+      "artist": "Miley Cyrus"
+    },
+    {
+      "time": "17:41:00",
+      "title": "PEACE feat. WILYWNKA",
+      "artist": "SIRUP"
+    },
+    {
+      "time": "17:44:38",
+      "title": "Dangerous",
+      "artist": "Roxette"
+    },
+    {
+      "time": "17:48:13",
+      "title": "青嵐 (Aoarashi)",
+      "artist": "&TEAM"
+    },
+    {
+      "time": "17:51:02",
+      "title": "California Gurls feat. Snoop Dogg",
+      "artist": "Katy Perry"
+    },
+    {
+      "time": "17:54:52",
+      "title": "Do You Really Want To Hurt Me",
+      "artist": "Culture Club"
+    },
+    {
+      "time": "18:00:25",
+      "title": "涙の河",
+      "artist": "羊文学 & くるり"
+    },
+    {
+      "time": "18:04:37",
+      "title": "The First Time",
+      "artist": "Surface"
+    },
+    {
+      "time": "18:08:44",
+      "title": "SEASONS",
+      "artist": "浜崎あゆみ"
+    },
+    {
+      "time": "18:12:47",
+      "title": "Talking To The Moon ",
+      "artist": "Bruno Mars"
+    },
+    {
+      "time": "18:16:17",
+      "title": "Shape of My Heart",
+      "artist": "Sting"
+    },
+    {
+      "time": "18:20:44",
+      "title": "オアイコ",
+      "artist": "Aimer"
+    },
+    {
+      "time": "18:24:30",
+      "title": "Some Type Of Skin",
+      "artist": "AURORA"
+    },
+    {
+      "time": "18:27:30",
+      "title": "スターライトパレード",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "18:33:11",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley"
+    },
+    {
+      "time": "18:36:56",
+      "title": "幸せのアーチ",
+      "artist": "ビッケブランカ"
+    },
+    {
+      "time": "18:41:23",
+      "title": "1, 2, 3 feat. Jason Derulo & De La Ghetto",
+      "artist": "Sofia Reyes"
+    },
+    {
+      "time": "18:44:33",
+      "title": "結び",
+      "artist": "Ayumu Imazu"
+    },
+    {
+      "time": "18:47:55",
+      "title": "THE GREATEST",
+      "artist": "KING"
+    },
+    {
+      "time": "18:50:56",
+      "title": "異邦人",
+      "artist": "久保田早紀"
+    },
+    {
+      "time": "18:54:28",
+      "title": "Bobby",
+      "artist": "Phoebe Bridgers"
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-29T18:26:37.884Z",
+  "plays": [
+    {
+      "time": "08:30:14",
+      "title": "フラグメンツ",
+      "artist": "秦基博"
+    },
+    {
+      "time": "08:33:42",
+      "title": "We Are the Champions",
+      "artist": "Queen"
+    },
+    {
+      "time": "08:36:37",
+      "title": "ベルベットの詩",
+      "artist": "back number"
+    },
+    {
+      "time": "08:40:45",
+      "title": "expectations feat. Chappell Roan",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "08:44:25",
+      "title": "Setting The World On Fire",
+      "artist": "Kenny Chesney with P!nk"
+    },
+    {
+      "time": "08:47:55",
+      "title": "永遠(marriage ver.)",
+      "artist": "BENI"
+    },
+    {
+      "time": "08:52:51",
+      "title": "Girlfriend",
+      "artist": "Avril Lavigne"
+    },
+    {
+      "time": "08:56:22",
+      "title": "SHOW ME",
+      "artist": "森川由加里"
+    },
+    {
+      "time": "09:00:12",
+      "title": "どんなときも。",
+      "artist": "井上苑子"
+    },
+    {
+      "time": "09:04:27",
+      "title": "Bad Boy",
+      "artist": "Miami Sound Machine"
+    },
+    {
+      "time": "09:09:14",
+      "title": "Champagne",
+      "artist": "Remi Wolf"
+    },
+    {
+      "time": "09:12:42",
+      "title": "愛の歌",
+      "artist": "中島美嘉"
+    },
+    {
+      "time": "09:17:53",
+      "title": "Matches",
+      "artist": "Britney Spears & Backstreet Boys"
+    },
+    {
+      "time": "09:20:39",
+      "title": "Where Does My Heart Beat Now",
+      "artist": "Celine Dion"
+    },
+    {
+      "time": "09:24:54",
+      "title": "バブル - Bubble",
+      "artist": "tuki."
+    },
+    {
+      "time": "09:29:16",
+      "title": "燦燦",
+      "artist": "三浦大知"
+    },
+    {
+      "time": "09:33:31",
+      "title": "This Love",
+      "artist": "Maroon 5"
+    },
+    {
+      "time": "09:36:42",
+      "title": "ガムシャラ",
+      "artist": "MISIA"
+    },
+    {
+      "time": "09:40:12",
+      "title": "Alright",
+      "artist": "Janet Jackson"
+    },
+    {
+      "time": "09:44:40",
+      "title": "Bravest",
+      "artist": "向井太一"
+    },
+    {
+      "time": "09:49:17",
+      "title": "Get Lucky  feat. Pharrell Williams",
+      "artist": "Daft Punk"
+    },
+    {
+      "time": "09:55:11",
+      "title": "灰色",
+      "artist": "大森元貴"
+    },
+    {
+      "time": "09:59:11",
+      "title": "SS26",
+      "artist": "Charli xcx"
+    },
+    {
+      "time": "10:01:54",
+      "title": "Who Can It Be Now",
+      "artist": "Men At Work"
+    },
+    {
+      "time": "10:05:10",
+      "title": "So Good",
+      "artist": "REIKO"
+    },
+    {
+      "time": "10:09:25",
+      "title": "The Wave",
+      "artist": "Jungle"
+    },
+    {
+      "time": "10:12:40",
+      "title": "One Last Kiss",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "10:16:47",
+      "title": "The Girl Is Mine",
+      "artist": "Michael Jackson & Paul McCartney"
+    },
+    {
+      "time": "10:20:19",
+      "title": "Dancing On the Sun",
+      "artist": "Bahari"
+    },
+    {
+      "time": "10:23:22",
+      "title": "もっと強く抱きしめたなら",
+      "artist": "WANDS"
+    },
+    {
+      "time": "10:29:21",
+      "title": "一雫",
+      "artist": "ZONE"
+    },
+    {
+      "time": "10:33:25",
+      "title": "Kings & Queens",
+      "artist": "Ava Max"
+    },
+    {
+      "time": "10:36:01",
+      "title": "SMILE〜晴れ渡る空のように〜",
+      "artist": "桑田佳祐"
+    },
+    {
+      "time": "10:41:13",
+      "title": "Boogie's in My Soul",
+      "artist": "Chaka Khan & Snoop Dogg"
+    },
+    {
+      "time": "10:44:48",
+      "title": "DAN DAN 心魅かれてく",
+      "artist": "FIELD OF VIEW"
+    },
+    {
+      "time": "10:49:26",
+      "title": "大空港",
+      "artist": "離婚伝説"
+    },
+    {
+      "time": "10:54:06",
+      "title": "Blow Me (One Last Kiss)",
+      "artist": "P!nk"
+    },
+    {
+      "time": "10:57:52",
+      "title": "アトムの子",
+      "artist": "山下達郎"
+    },
+    {
+      "time": "11:02:04",
+      "title": "Me Too",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "11:05:02",
+      "title": "グッタイム",
+      "artist": "Snow Man"
+    },
+    {
+      "time": "11:09:32",
+      "title": "結び",
+      "artist": "Ayumu Imazu"
+    },
+    {
+      "time": "11:12:54",
+      "title": "I've Been in Love Before",
+      "artist": "Cutting Crew"
+    },
+    {
+      "time": "11:18:02",
+      "title": "空を見なよ",
+      "artist": "シャ乱Q"
+    },
+    {
+      "time": "11:21:58",
+      "title": "THE GREATEST",
+      "artist": "KING"
+    },
+    {
+      "time": "11:24:59",
+      "title": "Night Fever",
+      "artist": "Bee Gees"
+    },
+    {
+      "time": "11:29:28",
+      "title": "PLAYBACK",
+      "artist": "JUJU"
+    },
+    {
+      "time": "11:32:37",
+      "title": "Fallin'",
+      "artist": "Why Don't We"
+    },
+    {
+      "time": "11:36:06",
+      "title": "A Good Day",
+      "artist": "Anderson .Paak & Cordae"
+    },
+    {
+      "time": "11:38:29",
+      "title": "What if",
+      "artist": "NiziU"
+    },
+    {
+      "time": "11:41:44",
+      "title": "Try Everything",
+      "artist": "Shakira"
+    },
+    {
+      "time": "11:44:54",
+      "title": "エンバートーチ",
+      "artist": "sumika"
+    },
+    {
+      "time": "11:49:28",
+      "title": "inside you",
+      "artist": "milet"
+    },
+    {
+      "time": "11:52:57",
+      "title": "Rise feat. Jack & Jack",
+      "artist": "Jonas Blue"
+    },
+    {
+      "time": "11:56:01",
+      "title": "素敵なルネッサンス",
+      "artist": "平松愛理"
+    },
+    {
+      "time": "12:00:14",
+      "title": "夜鷹 - Yodaka",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "12:03:28",
+      "title": "I Wanna Be Rich",
+      "artist": "Calloway"
+    },
+    {
+      "time": "12:09:15",
+      "title": "銀の龍の背に乗って",
+      "artist": "中島みゆき"
+    },
+    {
+      "time": "12:15:10",
+      "title": "Say So",
+      "artist": "Doja Cat"
+    },
+    {
+      "time": "12:19:01",
+      "title": "JOY",
+      "artist": "YUKI"
+    },
+    {
+      "time": "12:23:12",
+      "title": "Made My Night",
+      "artist": "LE SSERAFIM"
+    },
+    {
+      "time": "12:25:15",
+      "title": "doku",
+      "artist": "yama"
+    },
+    {
+      "time": "12:29:19",
+      "title": "I believe 2016 ver.",
+      "artist": "絢香"
+    },
+    {
+      "time": "12:34:03",
+      "title": "Boogie Wonderland",
+      "artist": "Earth, Wind & Fire"
+    },
+    {
+      "time": "12:38:43",
+      "title": "Rolling star",
+      "artist": "YUI"
+    },
+    {
+      "time": "12:41:47",
+      "title": "Some Type Of Skin",
+      "artist": "AURORA"
+    },
+    {
+      "time": "12:44:47",
+      "title": "Period",
+      "artist": "iri"
+    },
+    {
+      "time": "12:49:19",
+      "title": "Waiting For You",
+      "artist": "Crystal Kay"
+    },
+    {
+      "time": "12:52:31",
+      "title": "Motivation",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "time": "12:56:19",
+      "title": "マスク・ド・カメロ",
+      "artist": "ポルノグラフィティ"
+    },
+    {
+      "time": "13:00:04",
+      "title": "Hello, Again 〜昔からある場所〜",
+      "artist": "My Little Lover"
+    },
+    {
+      "time": "13:04:55",
+      "title": "Fight Song",
+      "artist": "Rachel Platten"
+    },
+    {
+      "time": "13:09:29",
+      "title": "幸せについて、僕が考えたこと",
+      "artist": "優里"
+    },
+    {
+      "time": "13:13:06",
+      "title": "A Million Dreams",
+      "artist": "P!nk"
+    },
+    {
+      "time": "13:17:26",
+      "title": "First Love",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "13:21:35",
+      "title": "Her feat. Pharrell Williams",
+      "artist": "John Legend"
+    },
+    {
+      "time": "13:24:15",
+      "title": "もう一度",
+      "artist": "Tani Yuuki"
+    },
+    {
+      "time": "13:29:30",
+      "title": "swim?",
+      "artist": "KAITO"
+    },
+    {
+      "time": "13:32:41",
+      "title": "I Knew I Loved You",
+      "artist": "Savage Garden"
+    },
+    {
+      "time": "13:36:12",
+      "title": "僕にはどうしてわかるんだろう",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "13:40:26",
+      "title": "SEASONS",
+      "artist": "浜崎あゆみ"
+    },
+    {
+      "time": "13:44:29",
+      "title": "Hold Back the River",
+      "artist": "James Bay"
+    },
+    {
+      "time": "13:49:32",
+      "title": "Dance Dance Dance!",
+      "artist": "Barry Can't Swim"
+    },
+    {
+      "time": "13:53:04",
+      "title": "虹",
+      "artist": "菅田将暉"
+    },
+    {
+      "time": "13:57:10",
+      "title": "No Matter What",
+      "artist": "George Lamond with Brenda K. Starr"
+    },
+    {
+      "time": "14:01:32",
+      "title": "コメット",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "14:05:26",
+      "title": "Dear Future Husband",
+      "artist": "Meghan Trainor"
+    },
+    {
+      "time": "14:09:42",
+      "title": "Drive Safe. ",
+      "artist": "Myles Smith & Niall Horan"
+    },
+    {
+      "time": "14:12:56",
+      "title": "オールドファッション",
+      "artist": "back number"
+    },
+    {
+      "time": "14:16:58",
+      "title": "Chiquitita",
+      "artist": "ABBA"
+    },
+    {
+      "time": "14:22:08",
+      "title": "TABOO",
+      "artist": "緑黄色社会"
+    },
+    {
+      "time": "14:25:35",
+      "title": "Kid",
+      "artist": "The Pretenders"
+    },
+    {
+      "time": "14:29:40",
+      "title": "はじまりのさよなら",
+      "artist": "sumika"
+    },
+    {
+      "time": "14:33:54",
+      "title": "The Way feat. Mac Miller",
+      "artist": "Ariana Grande"
+    },
+    {
+      "time": "14:37:35",
+      "title": "愛のしるし",
+      "artist": "PUFFY"
+    },
+    {
+      "time": "14:40:14",
+      "title": "serena joy",
+      "artist": "Olivia Rodrigo"
+    },
+    {
+      "time": "14:43:14",
+      "title": "花になれ",
+      "artist": "指田郁也"
+    },
+    {
+      "time": "14:49:46",
+      "title": "Don't Know Why",
+      "artist": "Norah Jones"
+    },
+    {
+      "time": "14:52:45",
+      "title": "GOLDEN",
+      "artist": "梅田サイファー"
+    },
+    {
+      "time": "14:57:14",
+      "title": "Lovin' You",
+      "artist": "Janet Kay"
+    },
+    {
+      "time": "15:03:12",
+      "title": "Chase the Chance",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "15:07:19",
+      "title": "You Need To Calm Down",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "15:11:15",
+      "title": "You feat. UMI",
+      "artist": "藤井風"
+    },
+    {
+      "time": "15:15:48",
+      "title": "Easy",
+      "artist": "The Commodores"
+    },
+    {
+      "time": "15:19:43",
+      "title": "PEACE feat. WILYWNKA",
+      "artist": "SIRUP"
+    },
+    {
+      "time": "15:23:21",
+      "title": "HELLO WORLD",
+      "artist": "LiSA"
+    },
+    {
+      "time": "15:29:19",
+      "title": "失恋の神さま",
+      "artist": "中村千尋"
+    },
+    {
+      "time": "15:33:16",
+      "title": "Chained To The Rhythm",
+      "artist": "Katy Perry"
+    },
+    {
+      "time": "15:37:07",
+      "title": "Woven City",
+      "artist": "ナオト・インティライミ"
+    },
+    {
+      "time": "15:39:55",
+      "title": "Shape of My Heart",
+      "artist": "Sting"
+    },
+    {
+      "time": "15:44:22",
+      "title": "女の子は誰でも",
+      "artist": "東京事変"
+    },
+    {
+      "time": "15:49:23",
+      "title": "ナラタージュ",
+      "artist": "adieu"
+    },
+    {
+      "time": "15:54:52",
+      "title": "To Love Somebody",
+      "artist": "Holly Humberstone"
+    },
+    {
+      "time": "15:58:44",
+      "title": "普通の今夜のことを -let tonight be forever remembered-",
+      "artist": "三浦大知"
+    },
+    {
+      "time": "16:01:43",
+      "title": "It's You",
+      "artist": "LOVE PSYCHEDELICO"
+    },
+    {
+      "time": "16:05:23",
+      "title": "Doesn't Really Matter (Remix)",
+      "artist": "Janet Jackson & BE:FIRST"
+    },
+    {
+      "time": "16:09:29",
+      "title": "Tom and Jerry",
+      "artist": "John Mayer"
+    },
+    {
+      "time": "16:13:09",
+      "title": "花",
+      "artist": "夏川りみ"
+    },
+    {
+      "time": "16:19:04",
+      "title": "APT.",
+      "artist": "ROSE & Bruno Mars"
+    },
+    {
+      "time": "16:21:50",
+      "title": "Yellow Brick Road",
+      "artist": "ONE OR EIGHT"
+    },
+    {
+      "time": "16:24:32",
+      "title": "I Love Your Smile",
+      "artist": "Shanice"
+    },
+    {
+      "time": "16:29:27",
+      "title": "運命さがし",
+      "artist": "マカロニえんぴつ"
+    },
+    {
+      "time": "16:32:45",
+      "title": "19 in 99",
+      "artist": "Nick Carter"
+    },
+    {
+      "time": "16:36:06",
+      "title": "空へ",
+      "artist": "山崎まさよし"
+    },
+    {
+      "time": "16:40:31",
+      "title": "Hips Don't Lie feat. Wyclef Jean",
+      "artist": "Shakira"
+    },
+    {
+      "time": "16:44:03",
+      "title": "まちがいさがし",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "16:49:33",
+      "title": "Bury It feat. Harley Williams",
+      "artist": "CHVRCHES"
+    },
+    {
+      "time": "16:52:34",
+      "title": "恋のはじまり",
+      "artist": "家入レオ×大原櫻子×藤原さくら"
+    },
+    {
+      "time": "16:56:06",
+      "title": "Hello Mr. Monkey",
+      "artist": "Arabesque"
+    },
+    {
+      "time": "17:10:12",
+      "title": "好きでいて",
+      "artist": "Ado"
+    },
+    {
+      "time": "17:14:12",
+      "title": "Sending All My Love",
+      "artist": "Linear"
+    },
+    {
+      "time": "17:17:53",
+      "title": "君はロックを聴かない",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "17:21:49",
+      "title": "Danceteria",
+      "artist": "Madonna"
+    },
+    {
+      "time": "17:25:43",
+      "title": "Farewell",
+      "artist": "Superfly"
+    },
+    {
+      "time": "17:30:43",
+      "title": "アゲハ蝶",
+      "artist": "ポルノグラフィティ"
+    },
+    {
+      "time": "17:35:15",
+      "title": "Red Dress",
+      "artist": "MAGIC!"
+    },
+    {
+      "time": "17:38:32",
+      "title": "それなのに",
+      "artist": "Uru"
+    },
+    {
+      "time": "17:42:23",
+      "title": "Falling in Love (Uh-Oh)",
+      "artist": "Miami Sound Machine"
+    },
+    {
+      "time": "17:46:00",
+      "title": "ハルカ",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "17:49:58",
+      "title": "Telephone feat. Beyonce",
+      "artist": "Lady Gaga"
+    },
+    {
+      "time": "17:53:35",
+      "title": "気まぐれ",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "17:57:00",
+      "title": "What a Wonderful World",
+      "artist": "Louis Armstrong"
+    },
+    {
+      "time": "18:00:30",
+      "title": "キツネノボタン",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "18:04:16",
+      "title": "Hotel California",
+      "artist": "Eagles"
+    },
+    {
+      "time": "18:10:30",
+      "title": "悪女",
+      "artist": "中島みゆき"
+    },
+    {
+      "time": "18:14:23",
+      "title": "Opalite",
+      "artist": "Taylor Swift"
+    },
+    {
+      "time": "18:18:13",
+      "title": "Don't Stop Me Now",
+      "artist": "Queen"
+    },
+    {
+      "time": "18:21:34",
+      "title": "若い広場",
+      "artist": "桑田佳祐"
+    },
+    {
+      "time": "18:25:45",
+      "title": "This Is It (Orchestra Version) ",
+      "artist": "Michael Jackson"
+    },
+    {
+      "time": "18:30:34",
+      "title": "何度でも",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "18:34:18",
+      "title": "Dancing On The Wall",
+      "artist": "MUNA"
+    },
+    {
+      "time": "18:38:02",
+      "title": "灯り",
+      "artist": "ストレイテナー×秦基博"
+    },
+    {
+      "time": "18:42:20",
+      "title": "Love You Like A Love Song",
+      "artist": "Selena Gomez & The Scene"
+    },
+    {
+      "time": "18:45:23",
+      "title": "Stella",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "18:49:07",
+      "title": "He Gets Me So High",
+      "artist": "beabadoobee"
+    },
+    {
+      "time": "18:51:46",
+      "title": "無礼な！",
+      "artist": "ポルカドットスティングレイ"
+    },
+    {
+      "time": "18:54:27",
+      "title": "Get Up",
+      "artist": "MONOEYES"
+    }
+  ]
+}

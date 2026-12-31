@@ -1,11 +1,706 @@
 {
   "date": "2026-12-31",
-  "fetchedAt": "2026-12-30T22:07:49.834Z",
+  "fetchedAt": "2026-12-31T18:20:04.570Z",
   "plays": [
     {
       "time": "09:00:00",
       "title": "ハッピー ラニィ スペシャル♪ 2026-2027",
       "artist": "ライド・オン・ミュージック with Family♪"
+    },
+    {
+      "time": "09:00:36",
+      "title": "RIDE ON TIME",
+      "artist": "山下達郎"
+    },
+    {
+      "time": "09:04:45",
+      "title": "烏",
+      "artist": "米津玄師"
+    },
+    {
+      "time": "09:10:01",
+      "title": "木綿のハンカチーフ",
+      "artist": "太田裕美"
+    },
+    {
+      "time": "09:13:40",
+      "title": "Just The Way You Are",
+      "artist": "Billy Joel"
+    },
+    {
+      "time": "09:16:56",
+      "title": "歩いて帰ろう",
+      "artist": "斉藤和義"
+    },
+    {
+      "time": "09:20:20",
+      "title": "I Just Called to Say I Love You",
+      "artist": "Stevie Wonder"
+    },
+    {
+      "time": "09:24:35",
+      "title": "花束を君に",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "09:30:15",
+      "title": "I'm in the Mood for Dancing",
+      "artist": "The Nolans"
+    },
+    {
+      "time": "09:33:14",
+      "title": "眠れぬ夜",
+      "artist": "オフコース"
+    },
+    {
+      "time": "09:36:05",
+      "title": "If We Hold on Together",
+      "artist": "Diana Ross"
+    },
+    {
+      "time": "09:40:02",
+      "title": "いとしのエリー",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "09:44:11",
+      "title": "群青",
+      "artist": "YOASOBI"
+    },
+    {
+      "time": "09:49:24",
+      "title": "ロビンソン",
+      "artist": "スピッツ"
+    },
+    {
+      "time": "09:53:33",
+      "title": "プラスティック・ラブ",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "09:58:15",
+      "title": "Kiss on My List",
+      "artist": "Daryl Hall & John Oates"
+    },
+    {
+      "time": "10:02:23",
+      "title": "守ってあげたい",
+      "artist": "松任谷由実"
+    },
+    {
+      "time": "10:06:22",
+      "title": "Dynamite",
+      "artist": "BTS"
+    },
+    {
+      "time": "10:11:16",
+      "title": "ゲレンデがとけるほど恋したい",
+      "artist": "広瀬香美"
+    },
+    {
+      "time": "10:16:14",
+      "title": "Every Breath You Take",
+      "artist": "Police"
+    },
+    {
+      "time": "10:20:05",
+      "title": "壊れかけのRadio",
+      "artist": "徳永英明"
+    },
+    {
+      "time": "10:25:02",
+      "title": "PLAYING WITH FIRE",
+      "artist": "BLACKPINK"
+    },
+    {
+      "time": "10:29:27",
+      "title": "恋するカレン",
+      "artist": "大滝詠一"
+    },
+    {
+      "time": "10:32:41",
+      "title": "Rainy Days and Mondays",
+      "artist": "Carpenters"
+    },
+    {
+      "time": "10:36:10",
+      "title": "Time goes by",
+      "artist": "Every Little Thing"
+    },
+    {
+      "time": "10:41:14",
+      "title": "El Condor Pasa",
+      "artist": "Simon & Garfunkel"
+    },
+    {
+      "time": "10:43:36",
+      "title": "花",
+      "artist": "藤井風"
+    },
+    {
+      "time": "10:48:50",
+      "title": "どんなときも。",
+      "artist": "槇原敬之"
+    },
+    {
+      "time": "10:53:38",
+      "title": "Woman",
+      "artist": "John Lennon"
+    },
+    {
+      "time": "10:56:52",
+      "title": "なごり雪",
+      "artist": "イルカ"
+    },
+    {
+      "time": "11:00:17",
+      "title": "Have You Never Been Mellow",
+      "artist": "Olivia Newton-John"
+    },
+    {
+      "time": "11:03:40",
+      "title": "I LOVE...",
+      "artist": "Official髭男dism"
+    },
+    {
+      "time": "11:09:54",
+      "title": "I'll Remember",
+      "artist": "Madonna"
+    },
+    {
+      "time": "11:13:56",
+      "title": "Tomorrow never knows",
+      "artist": "Mr.Children"
+    },
+    {
+      "time": "11:18:53",
+      "title": "Lowdown",
+      "artist": "Boz Scaggs"
+    },
+    {
+      "time": "11:23:00",
+      "title": "マリーゴールド",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "11:29:11",
+      "title": "Don't Stop Me Now",
+      "artist": "Queen"
+    },
+    {
+      "time": "11:32:32",
+      "title": "ふたりの愛ランド",
+      "artist": "石川優子とチャゲ"
+    },
+    {
+      "time": "11:36:13",
+      "title": "I Want It That Way",
+      "artist": "Backstreet Boys"
+    },
+    {
+      "time": "11:39:40",
+      "title": "タッチ",
+      "artist": "岩崎良美"
+    },
+    {
+      "time": "11:42:46",
+      "title": "SMILE〜晴れ渡る空のように〜",
+      "artist": "桑田佳祐"
+    },
+    {
+      "time": "11:49:13",
+      "title": "September",
+      "artist": "Earth, Wind & Fire"
+    },
+    {
+      "time": "11:52:37",
+      "title": "セーラー服と機関銃",
+      "artist": "薬師丸ひろ子"
+    },
+    {
+      "time": "11:56:54",
+      "title": "傘",
+      "artist": "King Gnu"
+    },
+    {
+      "time": "12:00:38",
+      "title": "赤いスイートピー",
+      "artist": "松田聖子"
+    },
+    {
+      "time": "12:04:07",
+      "title": "恋するフォーチュンクッキー",
+      "artist": "AKB48"
+    },
+    {
+      "time": "12:09:58",
+      "title": "TOKIO",
+      "artist": "沢田研二"
+    },
+    {
+      "time": "12:14:14",
+      "title": "That's Me",
+      "artist": "ABBA"
+    },
+    {
+      "time": "12:17:21",
+      "title": "少年時代",
+      "artist": "井上陽水"
+    },
+    {
+      "time": "12:20:31",
+      "title": "Do You Believe in Love",
+      "artist": "Huey Lewis and the News"
+    },
+    {
+      "time": "12:23:43",
+      "title": "ヒロイン",
+      "artist": "back number"
+    },
+    {
+      "time": "12:29:20",
+      "title": "悲しみがとまらない",
+      "artist": "杏里"
+    },
+    {
+      "time": "12:33:30",
+      "title": "Lost In Love ",
+      "artist": "Air Supply"
+    },
+    {
+      "time": "12:37:08",
+      "title": "Monkey Magic",
+      "artist": "ゴダイゴ"
+    },
+    {
+      "time": "12:40:43",
+      "title": "Life",
+      "artist": "Des'ree"
+    },
+    {
+      "time": "12:43:56",
+      "title": "猫",
+      "artist": "DISH//"
+    },
+    {
+      "time": "12:49:36",
+      "title": "DEPARTURES",
+      "artist": "globe"
+    },
+    {
+      "time": "12:54:43",
+      "title": "Sky High",
+      "artist": "Jigsaw"
+    },
+    {
+      "time": "12:57:25",
+      "title": "ふられ気分でRock'n' Roll",
+      "artist": "TOM★CAT"
+    },
+    {
+      "time": "13:01:29",
+      "title": "Take It Easy",
+      "artist": "Eagles"
+    },
+    {
+      "time": "13:04:52",
+      "title": "パプリカ",
+      "artist": "Foorin"
+    },
+    {
+      "time": "13:09:52",
+      "title": "勝手にシンドバッド",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "13:13:36",
+      "title": "Will You Dance?",
+      "artist": "Janis Ian"
+    },
+    {
+      "time": "13:16:33",
+      "title": "CAN YOU CELEBRATE?",
+      "artist": "安室奈美恵"
+    },
+    {
+      "time": "13:22:08",
+      "title": "Take On Me",
+      "artist": "a-ha"
+    },
+    {
+      "time": "13:25:38",
+      "title": "花びらたちのマーチ",
+      "artist": "Aimer"
+    },
+    {
+      "time": "13:29:59",
+      "title": "突然",
+      "artist": "FIELD OF VIEW"
+    },
+    {
+      "time": "13:34:22",
+      "title": "Always",
+      "artist": "Atlantic Starr"
+    },
+    {
+      "time": "13:37:50",
+      "title": "音楽のような風",
+      "artist": "EPO"
+    },
+    {
+      "time": "13:41:51",
+      "title": "Hooked on a Feeling",
+      "artist": "B. J. Thomas"
+    },
+    {
+      "time": "13:44:27",
+      "title": "明るい未来",
+      "artist": "never young beach"
+    },
+    {
+      "time": "13:49:26",
+      "title": "晴れたらいいね",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "13:53:24",
+      "title": "花火",
+      "artist": "aiko"
+    },
+    {
+      "time": "13:57:56",
+      "title": "Stand By Me",
+      "artist": "Ben E. King"
+    },
+    {
+      "time": "14:00:49",
+      "title": "世界中の誰よりきっと",
+      "artist": "中山美穂 & WANDS"
+    },
+    {
+      "time": "14:04:46",
+      "title": "Carrying Happiness",
+      "artist": "Mrs. GREEN APPLE"
+    },
+    {
+      "time": "14:10:04",
+      "title": "ひだまりの詩",
+      "artist": "Le Couple"
+    },
+    {
+      "time": "14:14:00",
+      "title": "あの紙ヒコーキ くもり空わって",
+      "artist": "19"
+    },
+    {
+      "time": "14:18:09",
+      "title": "Man in the Mirror",
+      "artist": "Michael Jackson"
+    },
+    {
+      "time": "14:23:19",
+      "title": "好きだ。",
+      "artist": "Little Glee Monster"
+    },
+    {
+      "time": "14:29:29",
+      "title": "夏色",
+      "artist": "ゆず"
+    },
+    {
+      "time": "14:32:43",
+      "title": "M",
+      "artist": "Princess Princess"
+    },
+    {
+      "time": "14:37:07",
+      "title": "Top of The World",
+      "artist": "Carpenters"
+    },
+    {
+      "time": "14:40:01",
+      "title": "待つわ",
+      "artist": "あみん"
+    },
+    {
+      "time": "14:44:16",
+      "title": "Dragon Night",
+      "artist": "SEKAI NO OWARI"
+    },
+    {
+      "time": "14:49:11",
+      "title": "ひこうき雲",
+      "artist": "荒井由実"
+    },
+    {
+      "time": "14:52:23",
+      "title": "Glory of Love",
+      "artist": "Peter Cetera"
+    },
+    {
+      "time": "14:56:32",
+      "title": "踊り子",
+      "artist": "Vaundy"
+    },
+    {
+      "time": "15:03:38",
+      "title": "HELLO",
+      "artist": "福山雅治"
+    },
+    {
+      "time": "15:07:32",
+      "title": "青嵐 (Aoarashi)",
+      "artist": "&TEAM"
+    },
+    {
+      "time": "15:11:33",
+      "title": "Secret of my heart",
+      "artist": "倉木麻衣"
+    },
+    {
+      "time": "15:15:45",
+      "title": "My Heart Will Go On",
+      "artist": "Celine Dion"
+    },
+    {
+      "time": "15:20:13",
+      "title": "そして僕は途方に暮れる",
+      "artist": "大沢誉志幸"
+    },
+    {
+      "time": "15:24:08",
+      "title": "すずめ feat.十明",
+      "artist": "RADWIMPS"
+    },
+    {
+      "time": "15:29:12",
+      "title": "君がいるだけで",
+      "artist": "米米CLUB"
+    },
+    {
+      "time": "15:33:36",
+      "title": "You're The Inspiration",
+      "artist": "Chicago"
+    },
+    {
+      "time": "15:37:06",
+      "title": "悪女",
+      "artist": "中島みゆき"
+    },
+    {
+      "time": "15:40:59",
+      "title": "I Can See Clearly Now",
+      "artist": "Jimmy Cliff"
+    },
+    {
+      "time": "15:43:55",
+      "title": "アイノカタチ feat. HIDE (GReeeeN) ",
+      "artist": "MISIA"
+    },
+    {
+      "time": "15:49:23",
+      "title": "硝子の少年",
+      "artist": "KinKi Kids"
+    },
+    {
+      "time": "15:53:54",
+      "title": "Hello Mr. Monkey",
+      "artist": "Arabesque"
+    },
+    {
+      "time": "15:57:11",
+      "title": "Man&Woman",
+      "artist": "My Little Lover"
+    },
+    {
+      "time": "16:02:10",
+      "title": "Faith",
+      "artist": "George Michael"
+    },
+    {
+      "time": "16:05:08",
+      "title": "FLASH",
+      "artist": "Perfume"
+    },
+    {
+      "time": "16:11:15",
+      "title": "これが私の生きる道",
+      "artist": "PUFFY"
+    },
+    {
+      "time": "16:14:29",
+      "title": "Ai No Corrida",
+      "artist": "Quincy Jones"
+    },
+    {
+      "time": "16:20:33",
+      "title": "君は薔薇より美しい",
+      "artist": "布施明"
+    },
+    {
+      "time": "16:23:30",
+      "title": "Beautiful",
+      "artist": "Superfly"
+    },
+    {
+      "time": "16:29:30",
+      "title": "KNOCKIN' ON YOUR DOOR",
+      "artist": "L⇔R"
+    },
+    {
+      "time": "16:32:40",
+      "title": "春一番",
+      "artist": "キャンディーズ"
+    },
+    {
+      "time": "16:35:55",
+      "title": "Open Arms",
+      "artist": "Journey"
+    },
+    {
+      "time": "16:39:06",
+      "title": "長い夜",
+      "artist": "松山千春"
+    },
+    {
+      "time": "16:44:00",
+      "title": "いつかきっと",
+      "artist": "ナオト・インティライミ"
+    },
+    {
+      "time": "16:50:03",
+      "title": "Dance with Me",
+      "artist": "Orleans"
+    },
+    {
+      "time": "16:53:18",
+      "title": "ありがとう",
+      "artist": "いきものがかり"
+    },
+    {
+      "time": "17:10:38",
+      "title": "HOT LIMIT",
+      "artist": "T.M.Revolution"
+    },
+    {
+      "time": "17:14:12",
+      "title": "Take My Breath Away",
+      "artist": "Berlin"
+    },
+    {
+      "time": "17:18:13",
+      "title": "フレンズ",
+      "artist": "レベッカ"
+    },
+    {
+      "time": "17:22:31",
+      "title": "Livin' On A Prayer",
+      "artist": "Bon Jovi"
+    },
+    {
+      "time": "17:26:16",
+      "title": "夢想花",
+      "artist": "円広志"
+    },
+    {
+      "time": "17:31:22",
+      "title": "RAY",
+      "artist": "BUMP OF CHICKEN"
+    },
+    {
+      "time": "17:36:26",
+      "title": "First Love",
+      "artist": "宇多田ヒカル"
+    },
+    {
+      "time": "17:40:35",
+      "title": "Call Me",
+      "artist": "Blondie"
+    },
+    {
+      "time": "17:43:53",
+      "title": "1ダースの言い訳",
+      "artist": "稲垣潤一"
+    },
+    {
+      "time": "17:47:17",
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees"
+    },
+    {
+      "time": "17:51:50",
+      "title": "想い出がいっぱい",
+      "artist": "H2O"
+    },
+    {
+      "time": "17:55:44",
+      "title": "ミスター",
+      "artist": "KARA"
+    },
+    {
+      "time": "18:00:33",
+      "title": "らいおんハート",
+      "artist": "SMAP"
+    },
+    {
+      "time": "18:04:37",
+      "title": "One Moment in Time",
+      "artist": "Whitney Houston"
+    },
+    {
+      "time": "18:09:16",
+      "title": "木蘭の涙",
+      "artist": "スターダスト・レビュー"
+    },
+    {
+      "time": "18:13:55",
+      "title": "Le Freak",
+      "artist": "Chic"
+    },
+    {
+      "time": "18:17:15",
+      "title": "六本木心中",
+      "artist": "アン・ルイス"
+    },
+    {
+      "time": "18:22:15",
+      "title": "今、咲き誇る花たちよ",
+      "artist": "コブクロ"
+    },
+    {
+      "time": "18:27:06",
+      "title": "my graduation",
+      "artist": "SPEED"
+    },
+    {
+      "time": "18:32:17",
+      "title": "Everything She Wants",
+      "artist": "Wham!"
+    },
+    {
+      "time": "18:37:35",
+      "title": "星空のディスタンス",
+      "artist": "THE ALFEE"
+    },
+    {
+      "time": "18:41:38",
+      "title": "Waiting For A Star To Fall",
+      "artist": "Boy Meets Girl"
+    },
+    {
+      "time": "18:45:53",
+      "title": "異邦人",
+      "artist": "久保田早紀"
+    },
+    {
+      "time": "18:49:25",
+      "title": "新宝島",
+      "artist": "サカナクション"
+    },
+    {
+      "time": "18:54:17",
+      "title": "The Closing Of The Year",
+      "artist": "The Musical Cast of Toys"
     },
     {
       "time": "19:00:00",

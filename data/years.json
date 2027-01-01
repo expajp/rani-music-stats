@@ -3194,6 +3194,16 @@
       "releaseDate": "2025-09-08"
     }
   },
+  "bad medicine\tbon jovi": {
+    "year": 1988,
+    "lookedUpAt": "2027-01-01T18:40:09.156Z",
+    "itunes": {
+      "trackId": 1440857969,
+      "trackName": "Bad Medicine",
+      "artistName": "ボン・ジョヴィ",
+      "releaseDate": "1988-09-03"
+    }
+  },
   "bad romance\tlady gaga": {
     "year": 2009,
     "lookedUpAt": "2026-10-10T13:22:05.015Z",
@@ -15392,6 +15402,16 @@
       "trackName": "Marry You",
       "artistName": "ブルーノ・マーズ",
       "releaseDate": "2010-10-04"
+    }
+  },
+  "marta's song\tdeep forest": {
+    "year": 1995,
+    "lookedUpAt": "2027-01-01T18:40:12.907Z",
+    "itunes": {
+      "trackId": 457138068,
+      "trackName": "Marta's Song",
+      "artistName": "Deep Forest & Márta Sebestyén",
+      "releaseDate": "1995-06-20"
     }
   },
   "mary's prayer\tdanny wilson": {
@@ -39007,6 +39027,11 @@
   "明日2日も聴いてね。いい音楽で あなたの生活に彩りを♪\tハッピー ラニィ スペシャル♪ 2026-2027": {
     "year": null,
     "lookedUpAt": "2026-12-31T18:20:11.755Z",
+    "itunes": null
+  },
+  "明日3日も聴いてね。いい音楽で あなたの生活に彩りを♪\tハッピー ラニィ スペシャル♪ 2026-2027": {
+    "year": null,
+    "lookedUpAt": "2027-01-01T18:40:16.552Z",
     "itunes": null
   },
   "明日があるさ\tウルフルズ": {

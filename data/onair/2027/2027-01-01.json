@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "fetchedAt": "2026-12-31T18:20:06.976Z",
+  "fetchedAt": "2027-01-01T18:40:06.055Z",
   "plays": [
     {
       "time": "09:00:00",
@@ -371,6 +371,336 @@
       "time": "14:00:55",
       "title": "It's So Easy",
       "artist": "Linda Ronstadt"
+    },
+    {
+      "time": "14:03:18",
+      "title": "恋",
+      "artist": "星野源"
+    },
+    {
+      "time": "14:09:02",
+      "title": "オリビアを聴きながら",
+      "artist": "杏里"
+    },
+    {
+      "time": "14:13:30",
+      "title": "Crazy for You",
+      "artist": "Madonna"
+    },
+    {
+      "time": "14:17:28",
+      "title": "HERO（ヒーローになる時、それは今）",
+      "artist": "甲斐バンド"
+    },
+    {
+      "time": "14:21:01",
+      "title": "Down Under",
+      "artist": "Men At Work"
+    },
+    {
+      "time": "14:24:20",
+      "title": "ドライフラワー",
+      "artist": "優里"
+    },
+    {
+      "time": "14:30:12",
+      "title": "おなじ星",
+      "artist": "ジャングルスマイル"
+    },
+    {
+      "time": "14:35:49",
+      "title": "Beat It",
+      "artist": "Michael Jackson"
+    },
+    {
+      "time": "14:39:55",
+      "title": "Diamonds",
+      "artist": "Princess Princess"
+    },
+    {
+      "time": "14:44:36",
+      "title": "Candle in the Wind",
+      "artist": "Elton John"
+    },
+    {
+      "time": "14:48:17",
+      "title": "APT.",
+      "artist": "ROSE & Bruno Mars"
+    },
+    {
+      "time": "14:52:16",
+      "title": "All Night Long (All Night)",
+      "artist": "Lionel Richie"
+    },
+    {
+      "time": "14:56:17",
+      "title": "君はロックを聴かない",
+      "artist": "あいみょん"
+    },
+    {
+      "time": "15:00:38",
+      "title": "Hot Stuff",
+      "artist": "Donna Summer"
+    },
+    {
+      "time": "15:05:47",
+      "title": "新時代",
+      "artist": "Ado"
+    },
+    {
+      "time": "15:10:41",
+      "title": "風になりたい",
+      "artist": "THE BOOM"
+    },
+    {
+      "time": "15:14:10",
+      "title": "Do You Really Want To Hurt Me",
+      "artist": "Culture Club"
+    },
+    {
+      "time": "15:18:25",
+      "title": "愛を止めないで",
+      "artist": "オフコース"
+    },
+    {
+      "time": "15:21:58",
+      "title": "How Deep Is Your Love",
+      "artist": "Bee Gees"
+    },
+    {
+      "time": "15:25:17",
+      "title": "残響散歌",
+      "artist": "Aimer"
+    },
+    {
+      "time": "15:29:28",
+      "title": "バチェラー・ガール",
+      "artist": "稲垣潤一"
+    },
+    {
+      "time": "15:33:40",
+      "title": "Change the World",
+      "artist": "Eric Clapton"
+    },
+    {
+      "time": "15:37:26",
+      "title": "みずいろの雨",
+      "artist": "八神純子"
+    },
+    {
+      "time": "15:40:34",
+      "title": "I've Never Been To Me",
+      "artist": "Charlene"
+    },
+    {
+      "time": "15:44:15",
+      "title": "365日の紙飛行機",
+      "artist": "AKB48"
+    },
+    {
+      "time": "15:50:02",
+      "title": "探偵物語",
+      "artist": "薬師丸ひろ子"
+    },
+    {
+      "time": "15:53:47",
+      "title": "I Like Chopin",
+      "artist": "Gazebo"
+    },
+    {
+      "time": "15:57:45",
+      "title": "渋谷で5時",
+      "artist": "鈴木雅之&菊池桃子"
+    },
+    {
+      "time": "16:01:58",
+      "title": "Long Train Running",
+      "artist": "The Doobie Brothers"
+    },
+    {
+      "time": "16:05:04",
+      "title": "どうしてもどうしても",
+      "artist": "back number"
+    },
+    {
+      "time": "16:10:25",
+      "title": "不思議なピーチパイ",
+      "artist": "竹内まりや"
+    },
+    {
+      "time": "16:14:22",
+      "title": "Don't Let Me Be Misunderstood",
+      "artist": "Santa Esmeralda"
+    },
+    {
+      "time": "16:17:25",
+      "title": "Get Back in Love",
+      "artist": "山下達郎"
+    },
+    {
+      "time": "16:21:34",
+      "title": "Get on Your Feet",
+      "artist": "Gloria Estefan"
+    },
+    {
+      "time": "16:24:56",
+      "title": "Bad Girl",
+      "artist": "HANA"
+    },
+    {
+      "time": "16:29:38",
+      "title": "ラブ・ストーリーは突然に",
+      "artist": "小田和正"
+    },
+    {
+      "time": "16:34:12",
+      "title": "These Dreams",
+      "artist": "Heart"
+    },
+    {
+      "time": "16:38:17",
+      "title": "大都会",
+      "artist": "クリスタルキング"
+    },
+    {
+      "time": "16:43:03",
+      "title": "Flashdance...What a Feeling",
+      "artist": "Irene Cara"
+    },
+    {
+      "time": "16:46:51",
+      "title": "BDZ",
+      "artist": "TWICE"
+    },
+    {
+      "time": "16:51:14",
+      "title": "Twilight",
+      "artist": "Electric Light Orchestra"
+    },
+    {
+      "time": "16:54:33",
+      "title": "打上花火",
+      "artist": "DAOKO×米津玄師"
+    },
+    {
+      "time": "17:10:38",
+      "title": "夢をあきらめないで",
+      "artist": "岡村孝子"
+    },
+    {
+      "time": "17:14:54",
+      "title": "I Was Born To Love You",
+      "artist": "Queen"
+    },
+    {
+      "time": "17:19:30",
+      "title": "未来予想図ＩＩ",
+      "artist": "DREAMS COME TRUE"
+    },
+    {
+      "time": "17:25:43",
+      "title": "Dancing Queen",
+      "artist": "ABBA"
+    },
+    {
+      "time": "17:29:22",
+      "title": "Ya Ya (あの時代を忘れない)",
+      "artist": "サザンオールスターズ"
+    },
+    {
+      "time": "17:33:08",
+      "title": "Darling",
+      "artist": "西野カナ"
+    },
+    {
+      "time": "17:37:24",
+      "title": "出逢った頃のように",
+      "artist": "Every Little Thing"
+    },
+    {
+      "time": "17:41:35",
+      "title": "Hotel California",
+      "artist": "Eagles"
+    },
+    {
+      "time": "17:47:49",
+      "title": "世界が終るまでは・・・",
+      "artist": "WANDS"
+    },
+    {
+      "time": "17:52:57",
+      "title": "I Only Want to Be with You",
+      "artist": "Bay City Rollers"
+    },
+    {
+      "time": "17:56:18",
+      "title": "オトナブルー",
+      "artist": "新しい学校のリーダーズ"
+    },
+    {
+      "time": "18:00:58",
+      "title": "Timing",
+      "artist": "ブラックビスケッツ"
+    },
+    {
+      "time": "18:04:58",
+      "title": "Lambada",
+      "artist": "Kaoma"
+    },
+    {
+      "time": "18:08:13",
+      "title": "Wake Up",
+      "artist": "財津和夫"
+    },
+    {
+      "time": "18:12:30",
+      "title": "We Are The World",
+      "artist": "USA For Africa"
+    },
+    {
+      "time": "18:19:20",
+      "title": "夏の終りのハーモニー",
+      "artist": "井上陽水・安全地帯"
+    },
+    {
+      "time": "18:23:36",
+      "title": "エジソン",
+      "artist": "水曜日のカンパネラ"
+    },
+    {
+      "time": "18:26:51",
+      "title": "残酷な天使のテーゼ",
+      "artist": "高橋洋子"
+    },
+    {
+      "time": "18:30:48",
+      "title": "地上の星",
+      "artist": "中島みゆき"
+    },
+    {
+      "time": "18:35:41",
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley"
+    },
+    {
+      "time": "18:39:01",
+      "title": "Hello, Again 〜昔からある場所〜",
+      "artist": "My Little Lover"
+    },
+    {
+      "time": "18:43:52",
+      "title": "Bad Medicine",
+      "artist": "Bon Jovi"
+    },
+    {
+      "time": "18:48:55",
+      "title": "つけまつける",
+      "artist": "きゃりーぱみゅぱみゅ"
+    },
+    {
+      "time": "18:53:09",
+      "title": "SOMEDAY",
+      "artist": "佐野元春"
     },
     {
       "time": "19:00:00",
